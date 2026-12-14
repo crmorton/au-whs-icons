@@ -72,7 +72,7 @@ jobs:
           mkdir -p release_assets
           # 1. Canonical source (for Databricks Bronze UC Volume / SharePoint mirroring)
           zip -r "release_assets/au-whs-icons-${TAG}-canonical-source.zip" \
-            svgs manifest.json themes/theme.schema.json themes/default.json LICENSE NOTICE README.md THEMES.md
+            svgs manifest.json themes/theme.schema.json themes/default.json LICENSE NOTICE README.md THEMES.md CATALOGUE.md INTEGRATION.md
 
           # 2. Pre-built BI tables (Power BI CSV & Power Query M)
           (cd dist/bi-tables && zip -r "../../release_assets/au-whs-icons-${TAG}-bi-tables.zip" .)
