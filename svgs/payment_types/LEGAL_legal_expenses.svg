@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="LEGAL - Legal Expenses">
+  <title>LEGAL - Legal Expenses</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Soft circular halo -->
+  <circle cx="31" cy="31.5" r="17.5" fill="#FDE8E1"/>
+  <!-- Left weighing pan suspension & #DC4C2E bowl -->
+  <polygon points="17.2,22.2 11.8,34.4 22.6,34.4" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M11.4 34.4 H23.0 C22.4 37.8 20.0 39.4 17.2 39.4 C14.4 39.4 12.0 37.8 11.4 34.4 Z" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Right weighing pan suspension & #DC4C2E bowl -->
+  <polygon points="44.8,22.2 39.4,34.4 50.2,34.4" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M39.0 34.4 H50.6 C50.0 37.8 47.6 39.4 44.8 39.4 C42.0 39.4 39.6 37.8 39.0 34.4 Z" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Sculpted crossbeam, central pillar & stepped base -->
+  <path d="M16.2 21.8 C21.5 22.8 26.5 19.6 31.0 18.8 C35.5 19.6 40.5 22.8 45.8 21.8" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="29.4" y="17.6" width="3.2" height="27.2" fill="#64748B" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="31.0" cy="15.8" r="2.2" fill="#64748B" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="24.2" y="44.8" width="13.6" height="2.6" rx="1" fill="#64748B" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="21.5" y="47.4" width="19.0" height="2.8" rx="1.2" fill="#64748B" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Locked lower-right currency coin ($) -->
+  <circle cx="46.2" cy="46.2" r="7.5" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.7"/>
+  <line x1="46.2" y1="41.2" x2="46.2" y2="51.2" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M48.6 43.6 C48.0 42.7 47.1 42.3 46.1 42.3 C44.7 42.3 43.8 43.0 43.8 44.1 C43.8 45.2 44.6 45.7 46.2 46.1 C47.8 46.5 48.8 47.2 48.8 48.4 C48.8 49.5 47.7 50.2 46.2 50.2 C45.0 50.2 44.0 49.7 43.5 48.9" fill="none" stroke="#F8FAFC" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

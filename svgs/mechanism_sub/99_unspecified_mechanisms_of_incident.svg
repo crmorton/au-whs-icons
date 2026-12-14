@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Unspecified mechanisms of incident">
+  <title>99 - Unspecified mechanisms of incident</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Evenly spaced 10-segment dashed ring (unidentified / unspecified) -->
+  <circle cx="32" cy="32" r="18.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.8" stroke-dasharray="7.4 4.22" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="14" fill="#FDE8E1"/>
+  <!-- Pure-vector bold question mark -->
+  <path d="M26.5 26.8 C26.5 23.2 28.8 21 32.2 21 C35.5 21 37.8 23.1 37.8 26.1 C37.8 28.9 35.8 30.3 33.4 31.6 C32.3 32.2 31.9 33 31.9 34.6 V35.6" fill="none" stroke="#DC4C2E" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="31.9" cy="41.4" r="2.3" fill="#DC4C2E"/>
+</svg>

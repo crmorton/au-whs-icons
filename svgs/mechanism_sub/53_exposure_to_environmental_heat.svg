@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Exposure to environmental heat">
+  <title>53 - Exposure to environmental heat</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Blazing radiant sun -->
+  <circle cx="22.5" cy="27" r="6.2" fill="#DC4C2E"/>
+  <g stroke="#DC4C2E" stroke-width="2.4" stroke-linecap="round">
+    <line x1="31.5" y1="27" x2="35" y2="27"/>
+    <line x1="13.5" y1="27" x2="10" y2="27"/>
+    <line x1="22.5" y1="18" x2="22.5" y2="14.5"/>
+    <line x1="22.5" y1="36" x2="22.5" y2="39.5"/>
+    <line x1="28.9" y1="33.4" x2="31.3" y2="35.8"/>
+    <line x1="16.1" y1="33.4" x2="13.7" y2="35.8"/>
+    <line x1="16.1" y1="20.6" x2="13.7" y2="18.2"/>
+    <line x1="28.9" y1="20.6" x2="31.3" y2="18.2"/>
+  </g>
+  <!-- Ambient heat shimmer wave -->
+  <path d="M12.5 46.5 Q17.5 44.5 22.5 46.5 T32.5 46.5" fill="none" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- High-reading thermometer -->
+  <path d="M42 39 V16 A3.5 3.5 0 0 1 49 16 V39 A6.5 6.5 0 1 1 42 39 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.6" stroke-linejoin="round"/>
+  <circle cx="45.5" cy="44.5" r="3.6" fill="#DC4C2E"/>
+  <line x1="45.5" y1="44.5" x2="45.5" y2="18" stroke="#DC4C2E" stroke-width="3.2" stroke-linecap="round"/>
+  <g stroke="#64748B" stroke-width="1.8" stroke-linecap="round">
+    <line x1="51.5" y1="21" x2="54" y2="21"/>
+    <line x1="51.5" y1="27" x2="54" y2="27"/>
+    <line x1="51.5" y1="33" x2="54" y2="33"/>
+  </g>
+</svg>

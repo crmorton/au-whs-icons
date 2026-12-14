@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="11 - Cutting, slicing, sawing machinery">
+  <title>11 - Cutting, slicing, sawing machinery</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Soft cutting-arc aura -->
+  <path d="M18.5 27.5 A13.5 13.5 0 0 1 45.5 27.5 Z" fill="#FDE8E1"/>
+  <!-- Toothed circular saw blade protruding above bench -->
+  <path d="M22.2 27.5 L20.4 25.0 L23.5 24.4 L22.4 21.1 L25.7 21.5 L25.6 18.0 L28.7 19.6 L29.8 16.4 L32.2 18.8 L34.4 16.4 L35.6 19.6 L38.6 18.2 L38.5 21.5 L41.8 21.3 L40.6 24.4 L43.7 25.2 L41.8 27.5 Z" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="32" cy="26.5" r="2.1" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.4"/>
+  <!-- Fixed table saw frame & dust chute -->
+  <path d="M21.5 31 H46 V36.5 H26.5 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="14.5" y="31" width="4.2" height="19" rx="0.8" fill="#64748B" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="45.3" y="31" width="4.2" height="19" rx="0.8" fill="#64748B" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="18.7" y="42.5" width="26.6" height="3.2" fill="#94A3B8" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Flat bench tabletop -->
+  <rect x="11" y="27.5" width="42" height="3.5" rx="1" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

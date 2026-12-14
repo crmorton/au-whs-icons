@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Falls from a height">
+  <title>01 - Falls from a height</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Lower ground line & elevated platform/ledge -->
+  <line x1="10" y1="51" x2="54" y2="51" stroke="#64748B" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="10" y="28" width="14" height="23" rx="1.5" fill="#64748B"/>
+  <rect x="12" y="30" width="9" height="2" rx="1" fill="#94A3B8"/>
+  <!-- Downward fall arrow in drop zone -->
+  <line x1="30" y1="31" x2="30" y2="45.5" stroke="#DC4C2E" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M27 42.5 L30 46.2 L33 42.5" fill="none" stroke="#DC4C2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Worker tumbling forward off ledge -->
+  <circle cx="44" cy="36.5" r="3.7" fill="#1E293B"/>
+  <line x1="30" y1="22" x2="39" y2="31" stroke="#1E293B" stroke-width="5.2" stroke-linecap="round"/>
+  <!-- Arms reaching/flailing -->
+  <path d="M39 31 L36 40 L39 45" fill="none" stroke="#1E293B" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39 31 L46.5 28 L50.5 23" fill="none" stroke="#1E293B" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Legs kicking clear of edge -->
+  <line x1="30" y1="22" x2="19" y2="15" stroke="#1E293B" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M30 22 L24 24 L19 21" fill="none" stroke="#1E293B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

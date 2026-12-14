@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="5 - Clerical and Administration Workers">
+  <title>5 - Clerical and Administration Workers</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Smart-office shoulders & visible neck behind workstation -->
+  <path d="M16.2 47.5 C17.0 41.2 19.6 38.8 27.2 36.8 L27.6 33.2 H36.4 L36.8 36.8 C44.4 38.8 47.0 41.2 47.8 47.5 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M27.2 36.8 C29.0 39.6 35.0 39.6 36.8 36.8" fill="none" stroke="#1E293B" stroke-width="1.15" stroke-linecap="round"/>
+  <!-- Locked Detective broad-cranium bare head (1.35px) -->
+  <path d="M23.6 22.2 C23.2 14.6 26.4 10.4 32.0 10.4 C37.6 10.4 40.8 14.6 40.4 22.2 C41.8 22.6 42.0 25.8 40.2 27.4 C39.2 31.8 35.8 34.8 32.0 34.8 C28.2 34.8 24.8 31.8 23.8 27.4 C22.0 25.8 22.2 22.6 23.6 22.2 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.35" stroke-linejoin="round"/>
+  <!-- Open office laptop (foreground-left) -->
+  <polygon points="11.2,39.4 29.8,39.4 32.2,51.2 13.6,51.2" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M31.6 49.2 H36.4 C37.2 49.2 37.6 50.0 37.4 50.6 C37.2 51.0 36.8 51.2 36.0 51.2 H32.2 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round"/>
+  <!-- Tabbed administration folder (#DC4C2E focal accent, foreground-right) -->
+  <path d="M38.8 39.6 H43.4 L44.8 41.4 H52.4 V51.2 H38.8 Z" fill="#FDE8E1" stroke="#1E293B" stroke-width="1.25" stroke-linejoin="round"/>
+  <polygon points="40.6,43.0 53.6,43.0 51.6,51.2 38.8,51.2" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.25" stroke-linejoin="round"/>
+</svg>

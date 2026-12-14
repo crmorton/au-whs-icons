@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="58 - Lower limb - multiple locations">
+  <title>58 - Lower limb - multiple locations</title>
+  <defs>
+    <clipPath id="bs58-c">
+      <path d="M36.6 11.2 C35.8 14 35.6 16.2 36.2 18.2 C38.6 22.8 40.6 26.8 41.2 30.8 C41.6 32.8 40.8 34.8 39.8 37.2 C38.4 41.2 37.4 45 36.8 48.2 C36.6 49.4 37.4 50.2 39.6 51 C41.6 51.6 43.4 52 43.6 53 C43.8 53.8 42.8 54.2 41 54.2 C38.2 54.2 35.8 53.9 33.4 54.2 C31.6 54.4 30.4 53.8 30.6 52.4 C30.8 51 31.6 49.6 31.8 47.6 C32 44.4 31.2 41 31.6 38.2 C32 36.2 33 34.8 33.4 33.2 C31.4 30.4 27.6 26.6 24.4 23.6 C21.2 20.6 20.6 16.6 22.4 13.4 C23.2 12 23.8 11.2 24.4 10.6 Z"/>
+    </clipPath>
+  </defs>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <g transform="translate(-1.5 13) scale(0.76)">
+    <g clip-path="url(#bs58-c)">
+      <rect x="19" y="10" width="27" height="46" fill="#E2E8F0"/>
+      <path d="M19 10 H38 V18.8 C32.5 21.8 26 23.4 19 22 Z" fill="#DC4C2E"/>
+      <path d="M29 45.8 Q34.5 46.6 38.6 45.8 L45 50.5 V56 H29 Z" fill="#DC4C2E"/>
+    </g>
+    <path d="M36.6 11.2 C35.8 14 35.6 16.2 36.2 18.2 C38.6 22.8 40.6 26.8 41.2 30.8 C41.6 32.8 40.8 34.8 39.8 37.2 C38.4 41.2 37.4 45 36.8 48.2 C36.6 49.4 37.4 50.2 39.6 51 C41.6 51.6 43.4 52 43.6 53 C43.8 53.8 42.8 54.2 41 54.2 C38.2 54.2 35.8 53.9 33.4 54.2 C31.6 54.4 30.4 53.8 30.6 52.4 C30.8 51 31.6 49.6 31.8 47.6 C32 44.4 31.2 41 31.6 38.2 C32 36.2 33 34.8 33.4 33.2 C31.4 30.4 27.6 26.6 24.4 23.6 C21.2 20.6 20.6 16.6 22.4 13.4 C23.2 12 23.8 11.2 24.4 10.6" fill="none" stroke="#1E293B" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="37.5" y="11" width="17" height="10.5" rx="5.25" fill="#64748B"/>
+  <circle cx="42" cy="16.25" r="1.35" fill="#F8FAFC"/>
+  <circle cx="46" cy="16.25" r="1.35" fill="#F8FAFC"/>
+  <circle cx="50" cy="16.25" r="1.35" fill="#F8FAFC"/>
+</svg>

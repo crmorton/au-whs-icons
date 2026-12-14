@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="ACCEPTED - Accepted Claims">
+  <title>ACCEPTED - Accepted Claims</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Locked claim lifecycle document -->
+  <path d="M16.5 13.5 H35.0 L41.5 20.0 V47.5 C41.5 48.6 40.6 49.5 39.5 49.5 H18.5 C17.4 49.5 16.5 48.6 16.5 47.5 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.7" stroke-linejoin="round"/>
+  <polygon points="35.0,13.5 35.0,20.0 41.5,20.0" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="21.0" y1="22.8" x2="29.0" y2="22.8" stroke="#64748B" stroke-width="1.7" stroke-linecap="round"/>
+  <line x1="21.0" y1="27.2" x2="36.5" y2="27.2" stroke="#64748B" stroke-width="1.7" stroke-linecap="round"/>
+  <line x1="21.0" y1="31.6" x2="35.0" y2="31.6" stroke="#64748B" stroke-width="1.7" stroke-linecap="round"/>
+  <line x1="21.0" y1="36.0" x2="31.2" y2="36.0" stroke="#64748B" stroke-width="1.7" stroke-linecap="round"/>
+  <line x1="21.0" y1="40.4" x2="29.0" y2="40.4" stroke="#64748B" stroke-width="1.7" stroke-linecap="round"/>
+  <!-- Solid #DC4C2E acceptance checkmark stamp badge -->
+  <circle cx="43.2" cy="43.2" r="8.8" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.7"/>
+  <polyline points="38.8,43.4 41.8,46.4 47.8,40.0" fill="none" stroke="#F8FAFC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Being hit by an animal">
+  <title>23 - Being hit by an animal</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Floor -->
+  <line x1="10" y1="51" x2="54" y2="51" stroke="#64748B" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Worker recoiling cleanly on far left -->
+  <circle cx="14.5" cy="20" r="3.5" fill="#1E293B"/>
+  <line x1="16" y1="26.5" x2="18.5" y2="37.5" stroke="#1E293B" stroke-width="4.8" stroke-linecap="round"/>
+  <line x1="16" y1="27.5" x2="11" y2="34" stroke="#1E293B" stroke-width="2.9" stroke-linecap="round"/>
+  <line x1="16" y1="28" x2="21.5" y2="31.5" stroke="#1E293B" stroke-width="2.9" stroke-linecap="round"/>
+  <line x1="18.5" y1="37.5" x2="13" y2="49.5" stroke="#1E293B" stroke-width="3.3" stroke-linecap="round"/>
+  <line x1="18.5" y1="37.5" x2="21.5" y2="49.5" stroke="#1E293B" stroke-width="3.3" stroke-linecap="round"/>
+  <!-- Impact burst cleanly above gap between worker and charging bull -->
+  <line x1="21.2" y1="21.5" x2="19.5" y2="16.5" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="24" y1="20.5" x2="24.5" y2="15" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="27" y1="21" x2="29.5" y2="16.5" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Leftward motion arrow & streak behind charging animal -->
+  <line x1="53" y1="18.5" x2="41.5" y2="18.5" stroke="#DC4C2E" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M44.5 15.5 L41 18.5 L44.5 21.5" fill="none" stroke="#DC4C2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="51" y1="23.5" x2="44.5" y2="23.5" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Muscular charging bull / cattle silhouette -->
+  <path d="M26.5 37.8 C25.2 37.5 25 35.8 26 34.4 L28.5 31.2 C30 29.4 31.5 28.5 33.8 28 C36.2 26.5 40 26.5 43.2 27.8 L49.5 29 C52 29.5 53.5 31.8 53.5 35 C53.5 38.2 51.8 40.8 49 41.2 H36.5 C34.5 41.2 33 40 31.8 39 L28.5 38.5 Z" fill="#64748B"/>
+  <!-- Curved forward horn (same slate tone as animal) -->
+  <path d="M31 29.5 C28 28.8 26.2 27 26.2 24.2 C27.8 25.5 29.5 26.8 32.5 27.6 Z" fill="#64748B"/>
+  <circle cx="30.2" cy="33.5" r="1.3" fill="#F8FAFC"/>
+  <path d="M53 31.5 Q55.5 29.5 54.5 26" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+  <!-- Sturdy charging legs -->
+  <path d="M35.5 39.5 L31.5 45 L30 49.6" fill="none" stroke="#64748B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38.5 39.5 L40 45 L42 49.6" fill="none" stroke="#64748B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48.5 39.5 L46.5 45 L45 49.6" fill="none" stroke="#64748B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M51 38.5 L53 44.5 L54 49.6" fill="none" stroke="#64748B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

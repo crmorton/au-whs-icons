@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="5 - Chemicals and chemical products">
+  <title>5 - Chemicals and chemical products</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Stoppered reagent bottle (left): glass body, flush liquid & label, outer stroke on top -->
+  <path d="M19.5 13 H27.5 L26.7 17.5 H20.3 Z" fill="#64748B" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M20.3 17.5 H26.7 V21.5 C30.5 22.8 33 25.8 33 29.8 V46.5 C33 48.2 31.7 49.5 30 49.5 H17 C15.3 49.5 14 48.2 14 46.5 V29.8 C14 25.8 16.5 22.8 20.3 21.5 Z" fill="#E2E8F0"/>
+  <path d="M14 38.8 H33 V46.5 C33 48.2 31.7 49.5 30 49.5 H17 C15.3 49.5 14 48.2 14 46.5 Z" fill="#DC4C2E"/>
+  <rect x="14" y="28.2" width="19" height="10.6" fill="#F8FAFC"/>
+  <line x1="14" y1="28.2" x2="33" y2="28.2" stroke="#1E293B" stroke-width="1.4"/>
+  <line x1="14" y1="38.8" x2="33" y2="38.8" stroke="#1E293B" stroke-width="1.4"/>
+  <polygon points="20.2,30.5 23.2,33.5 20.2,36.5 17.2,33.5" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round"/>
+  <line x1="25.2" y1="32.1" x2="29.8" y2="32.1" stroke="#64748B" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="25.2" y1="34.9" x2="28.6" y2="34.9" stroke="#64748B" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M20.3 17.5 H26.7 V21.5 C30.5 22.8 33 25.8 33 29.8 V46.5 C33 48.2 31.7 49.5 30 49.5 H17 C15.3 49.5 14 48.2 14 46.5 V29.8 C14 25.8 16.5 22.8 20.3 21.5 Z" fill="none" stroke="#1E293B" stroke-width="1.7" stroke-linejoin="round"/>
+  <!-- Conical laboratory beaker (right): flush liquid fill, outer stroke on top -->
+  <path d="M38.5 30.5 H47.5 L46.2 34.5 L50.8 46.3 C51.3 47.8 50.2 49.5 48.6 49.5 H37.4 C35.8 49.5 34.7 47.8 35.2 46.3 L39.8 34.5 Z" fill="#E2E8F0"/>
+  <path d="M37.4 40.6 H48.6 L50.8 46.3 C51.3 47.8 50.2 49.5 48.6 49.5 H37.4 C35.8 49.5 34.7 47.8 35.2 46.3 Z" fill="#DC4C2E"/>
+  <line x1="37.4" y1="40.6" x2="48.6" y2="40.6" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="42.5" y1="34.5" x2="45.2" y2="34.5" stroke="#64748B" stroke-width="1.3" stroke-linecap="round"/>
+  <line x1="43.5" y1="37.5" x2="46.2" y2="37.5" stroke="#64748B" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M38.5 30.5 H47.5 L46.2 34.5 L50.8 46.3 C51.3 47.8 50.2 49.5 48.6 49.5 H37.4 C35.8 49.5 34.7 47.8 35.2 46.3 L39.8 34.5 Z" fill="none" stroke="#1E293B" stroke-width="1.7" stroke-linejoin="round"/>
+</svg>

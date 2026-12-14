@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Heat, electricity and other environmental factors">
+  <title>5 - Heat, electricity and other environmental factors</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Flame (heat) -->
+  <path d="M22 14 C26 21 32 27 32 36 C32 44 27 50 21 50 C14 50 10 44 10 37 C10 31 13 27 15 23 C15.5 26 16.5 28 18 28 C17.5 22 19.5 17 22 14 Z" fill="#DC4C2E"/>
+  <path d="M21.5 31 C24 34.5 26 37.5 26 41 C26 44.5 23.8 46.5 21 46.5 C18.2 46.5 16 44.5 16 41 C16 37.8 18.5 35 21.5 31 Z" fill="#F8FAFC"/>
+  <!-- Lightning bolt (electricity) -->
+  <path d="M45 14 L37 33 H44 L40 50 L54 28 H47 L52 14 Z" fill="#1E293B" stroke="#1E293B" stroke-width="1" stroke-linejoin="round"/>
+</svg>

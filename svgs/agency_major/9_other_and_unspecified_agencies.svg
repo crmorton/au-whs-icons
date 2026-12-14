@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="9 - Other and unspecified agencies">
+  <title>9 - Other and unspecified agencies</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Standardised upper-right unspecified (?) badge -->
+  <circle cx="46.5" cy="16.5" r="7.5" fill="#64748B"/>
+  <path d="M44.3 14.4 C44.3 13.0 45.3 12.1 46.6 12.1 C47.9 12.1 48.8 12.9 48.8 14.1 C48.8 15.1 48.1 15.6 47.4 16.1 C46.8 16.5 46.5 16.9 46.5 17.7" fill="none" stroke="#F8FAFC" stroke-width="1.9" stroke-linecap="round"/>
+  <circle cx="46.5" cy="20.4" r="1.1" fill="#F8FAFC"/>
+  <!-- Soft base aura -->
+  <ellipse cx="26" cy="49.5" rx="12.5" ry="2.6" fill="#FDE8E1"/>
+  <!-- Scaled lower-left isometric neutral object/agency cube -->
+  <polygon points="26,24.5 39,31.2 26,37.9 13,31.2" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="13,31.2 26,37.9 26,50.5 13,43.8" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="26,37.9 39,31.2 39,43.8 26,50.5" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

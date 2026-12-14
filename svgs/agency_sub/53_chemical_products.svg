@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="53 - Chemical products">
+  <title>53 - Chemical products</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Spray trigger lever -->
+  <path d="M26.5 18.2 L23.0 24.4 L25.6 25.4 L29.4 18.8 Z" fill="#64748B" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Spray head & nozzle (#DC4C2E top hood) -->
+  <path d="M22 14.0 H25.2 V17.8 H22 Z" fill="#64748B" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M25.2 13.4 H35.5 C38.8 13.4 41.2 15.8 41.2 19.0 V20.8 H29.5 L25.2 18.0 Z" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Contoured spray bottle body -->
+  <path d="M30.5 20.8 H39.2 V24.0 C39.2 26.2 40.6 28.0 41.8 30.8 C43.5 34.8 44.0 41.2 43.2 47.6 C43.0 49.4 41.6 50.8 39.8 50.8 H26.2 C24.4 50.8 23.0 49.4 22.8 47.6 C22.2 41.5 23.4 35.8 27.6 31.4 C29.8 29.0 30.5 26.8 30.5 24.0 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Neck grip collar -->
+  <line x1="30.5" y1="23.8" x2="39.2" y2="23.8" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Contoured chemical product label (flush #DC4C2E + #FDE8E1 stripe beneath outline) -->
+  <path d="M29.8 33.4 C32.8 31.8 37.2 31.8 39.2 33.8 C40.2 38.2 40.4 43.2 39.6 47.2 H26.8 C26.4 42.2 27.2 36.8 29.8 33.4 Z" fill="#DC4C2E"/>
+  <polygon points="26.6,41.6 40.0,38.4 40.0,42.2 26.7,45.2" fill="#FDE8E1"/>
+  <line x1="26.6" y1="41.6" x2="40.0" y2="38.4" stroke="#1E293B" stroke-width="1.3"/>
+  <line x1="26.7" y1="45.2" x2="40.0" y2="42.2" stroke="#1E293B" stroke-width="1.3"/>
+  <path d="M29.8 33.4 C32.8 31.8 37.2 31.8 39.2 33.8 C40.2 38.2 40.4 43.2 39.6 47.2 H26.8 C26.4 42.2 27.2 36.8 29.8 33.4 Z" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

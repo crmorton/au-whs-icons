@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Burn">
+  <title>D - Burn</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M32 11 C36.6 16.4 42.5 21.8 42.5 28.8 C42.5 34.6 37.8 38.8 32 38.8 C26.2 38.8 21.5 34.6 21.5 28.8 C21.5 24.8 23.4 21.4 25.6 18.8 C26 21.2 27.4 22.4 28.6 22.6 C27.8 18 29.8 13.8 32 11 Z" fill="#DC4C2E"/>
+  <path d="M32 23.5 C34.5 26.8 36.8 29.4 36.8 32.5 C36.8 35.2 34.6 37.2 32 37.2 C29.4 37.2 27.2 35.2 27.2 32.5 C27.2 29.5 29.8 26.5 32 23.5 Z" fill="#FDE8E1"/>
+  <path d="M13 46.8 Q32 41 51 46.8 L48.5 51.8 Q32 46.8 15.5 51.8 Z" fill="#FDE8E1"/>
+  <path d="M13 46.8 Q32 41 51 46.8" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M23.5 44.3 Q32 42.2 40.5 44.3" fill="none" stroke="#DC4C2E" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M16 51.5 Q32 47 48 51.5" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+</svg>

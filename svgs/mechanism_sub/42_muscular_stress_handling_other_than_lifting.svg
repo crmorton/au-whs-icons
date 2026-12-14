@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Muscular stress while handling objects other than lifting, carrying or putting down">
+  <title>42 - Muscular stress while handling objects other than lifting, carrying or putting down</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Floor -->
+  <line x1="10" y1="51" x2="54" y2="51" stroke="#64748B" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Heavy wheeled trolley / load being pushed -->
+  <rect x="37" y="27" width="15" height="17" rx="2" fill="#64748B"/>
+  <line x1="44.5" y1="27" x2="44.5" y2="33" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="40.5" cy="47.5" r="2.7" fill="#64748B"/>
+  <circle cx="48.5" cy="47.5" r="2.7" fill="#64748B"/>
+  <!-- Pushing direction arrow above load -->
+  <line x1="40" y1="20" x2="49.5" y2="20" stroke="#DC4C2E" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M46.5 17.5 L50 20 L46.5 22.5" fill="none" stroke="#DC4C2E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Worker leaning hard forward pushing load -->
+  <circle cx="29.5" cy="21" r="3.7" fill="#1E293B"/>
+  <line x1="26" y1="27.5" x2="19" y2="38" stroke="#1E293B" stroke-width="5.2" stroke-linecap="round"/>
+  <line x1="26" y1="28" x2="36" y2="30.5" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M19 38 L26 43 L25.5 49.5" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 38 L15 44 L11.5 49.5" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Shoulder / upper-back strain hotspot & radiating stress waves -->
+  <circle cx="24" cy="29.5" r="2.4" fill="#DC4C2E" stroke="#F8FAFC" stroke-width="1.2"/>
+  <line x1="21.5" y1="23.5" x2="19.5" y2="18" stroke="#DC4C2E" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="18" y1="26.5" x2="12.5" y2="23" stroke="#DC4C2E" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="16.5" y1="31.5" x2="11" y2="31" stroke="#DC4C2E" stroke-width="2.3" stroke-linecap="round"/>
+</svg>

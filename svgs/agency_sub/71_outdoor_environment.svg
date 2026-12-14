@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="71 - Outdoor environment">
+  <title>71 - Outdoor environment</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Warm outdoor sun & halo (#DC4C2E + #FDE8E1) -->
+  <circle cx="43.5" cy="21.5" r="9.2" fill="#FDE8E1"/>
+  <circle cx="43.5" cy="21.5" r="5.3" fill="#DC4C2E"/>
+  <!-- Distant rolling hillside (right) -->
+  <path d="M33 41.2 C40 37.5 47 36.2 53.5 36.2 V41.2 Z" fill="#64748B"/>
+  <path d="M33 41.2 C40 37.5 47 36.2 53.5 36.2" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Mid-ground rolling terrain slope -->
+  <path d="M10.5 37.8 C20.5 36.5 29.5 38.2 39.5 41.5 H53.5 V47.8 H10.5 Z" fill="#E2E8F0"/>
+  <path d="M10.5 37.8 C20.5 36.5 29.5 38.2 39.5 41.5 C44.5 40.5 49.0 40.2 53.5 40.2" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Foreground curved terrain path -->
+  <path d="M10.5 44.2 C22.5 42.2 33.5 48.5 53.5 48.5" fill="none" stroke="#1E293B" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M24.5 45.2 C32.5 42.5 41.5 41.0 53.5 40.2" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Sleek geometric faceted outdoor tree (left) -->
+  <polygon points="20.5,17.2 26.2,21.8 27.6,31.2 24.4,37.8 16.6,37.8 13.4,31.2 14.8,21.8" fill="#64748B" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="20.5" y1="23.5" x2="20.5" y2="43.8" stroke="#1E293B" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="20.5" y1="29.5" x2="24.0" y2="26.2" stroke="#1E293B" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="20.5" y1="32.5" x2="17.2" y2="29.8" stroke="#1E293B" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

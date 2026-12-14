@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Wounds, lacerations, amputations and internal organ damage">
+  <title>C - Wounds, lacerations, amputations and internal organ damage</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M12 24.5 Q18.5 19.5 25.2 18.2 L32 33.5 L38.8 18.2 Q45.5 19.5 52 24.5 V34 Q42 30.5 32 33.5 Q22 30.5 12 34 Z" fill="#FDE8E1"/>
+  <path d="M12 24.5 Q18.5 19.5 25.2 18.2" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M38.8 18.2 Q45.5 19.5 52 24.5" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M12 34 Q21 31.2 28.5 32.8" fill="none" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M35.5 32.8 Q43 31.2 52 34" fill="none" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M25.2 18.2 L30.2 29.8 L32 34.5 L33.8 29.8 L38.8 18.2" fill="#F8FAFC" stroke="#DC4C2E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 39.2 C32 39.2 27.2 44.6 27.2 47.8 C27.2 50.5 29.3 52.5 32 52.5 C34.7 52.5 36.8 50.5 36.8 47.8 C36.8 44.6 32 39.2 32 39.2 Z" fill="#DC4C2E"/>
+  <path d="M30.2 47.2 C30.2 48.6 31 49.5 31.8 49.8" fill="none" stroke="#FDE8E1" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M41.5 36.2 C41.5 36.2 38.6 39.6 38.6 41.6 C38.6 43.2 39.9 44.5 41.5 44.5 C43.1 44.5 44.4 43.2 44.4 41.6 C44.4 39.6 41.5 36.2 41.5 36.2 Z" fill="#DC4C2E"/>
+</svg>

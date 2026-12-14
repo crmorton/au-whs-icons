@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="34 - Garden and outdoor powered equipment">
+  <title>34 - Garden and outdoor powered equipment</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Standardised upper-left powered badge -->
+  <circle cx="15.5" cy="15.5" r="5.5" fill="#FDE8E1" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M16.4 12.0 L13.4 16.0 H15.6 L14.6 19.0 L17.6 15.0 H15.4 Z" fill="#DC4C2E"/>
+  <!-- Guide bar & cutting chain (#DC4C2E bar with dashed #1E293B chain teeth) -->
+  <g transform="rotate(-24 34 36)">
+    <rect x="30" y="31.5" width="23.5" height="6.8" rx="3.4" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="29.5" y="30.2" width="25.2" height="9.4" rx="4.7" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="2.1 1.8"/>
+    <circle cx="49.8" cy="34.9" r="1.4" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.1"/>
+    <!-- Front chain brake / safety guard & top wrap handle -->
+    <path d="M22 30.2 V24.5 C22 23.2 23.5 22.8 25.5 23.5 L29.5 29.8" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="30.5" y1="29.8" x2="31.8" y2="21.5" stroke="#1E293B" stroke-width="2.1" stroke-linecap="round"/>
+    <!-- Rear handle loop & throttle trigger -->
+    <path d="M11 35.8 C10.2 35.8 10.2 39.8 11.8 40.2 H21.5 V31.5 H14.5 C12.8 31.5 11.8 33.2 11 35.8 Z" fill="none" stroke="#1E293B" stroke-width="2.3" stroke-linejoin="round"/>
+    <line x1="14.5" y1="34.2" x2="18.2" y2="34.2" stroke="#DC4C2E" stroke-width="1.9" stroke-linecap="round"/>
+    <!-- Engine housing & side clutch cover -->
+    <path d="M19.5 30.5 C19.5 28.8 21 27.6 23 27.6 H28.5 L31.2 30.8 V39.8 H19.5 Z" fill="#64748B" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M23.2 32.5 H31.5 C32.5 32.5 33.2 33.2 33.2 34.2 V38.8 C33.2 39.8 32.5 40.5 31.5 40.5 H23.2 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle cx="27.2" cy="36.5" r="1.1" fill="#1E293B"/>
+    <circle cx="30.4" cy="36.5" r="1.1" fill="#1E293B"/>
+  </g>
+</svg>

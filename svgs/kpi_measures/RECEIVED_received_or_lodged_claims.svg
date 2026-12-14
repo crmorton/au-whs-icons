@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="RECEIVED - Received or Lodged Claims">
+  <title>RECEIVED - Received or Lodged Claims</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Downward #DC4C2E arrival arrow -->
+  <polygon points="29.4,11.0 34.6,11.0 34.6,17.2 38.0,17.2 32.0,23.6 26.0,17.2 29.4,17.2" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Inbox rear bevel walls -->
+  <polygon points="13.2,42.2 18.2,36.8 45.8,36.8 50.8,42.2" fill="#94A3B8" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Claim document entering inbox -->
+  <path d="M21.0 26.4 H37.4 L43.0 32.0 V45.0 H21.0 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.7" stroke-linejoin="round"/>
+  <polygon points="37.4,26.4 37.4,32.0 43.0,32.0" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="25.0" y1="33.4" x2="32.2" y2="33.4" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="25.0" y1="37.0" x2="38.2" y2="37.0" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="25.0" y1="40.6" x2="36.2" y2="40.6" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Front open inbox tray housing -->
+  <path d="M13.2 42.2 H23.6 L25.6 45.4 H38.4 L40.4 42.2 H50.8 V49.4 C50.8 50.5 49.9 51.4 48.8 51.4 H15.2 C14.1 51.4 13.2 50.5 13.2 49.4 Z" fill="#64748B" stroke="#1E293B" stroke-width="1.7" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="42 - Other handtools">
+  <title>42 - Other handtools</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Standardised upper-right Other (...) pill badge -->
+  <rect x="37.5" y="11" width="17" height="10.5" rx="5.25" fill="#64748B"/>
+  <circle cx="42" cy="16.25" r="1.4" fill="#F8FAFC"/>
+  <circle cx="46" cy="16.25" r="1.4" fill="#F8FAFC"/>
+  <circle cx="50" cy="16.25" r="1.4" fill="#F8FAFC"/>
+  <!-- Scaled manual claw hammer angled cleanly upper-left to lower-right -->
+  <g transform="rotate(-45 31 35)">
+    <!-- Handle shaft -->
+    <rect x="28.8" y="24.5" width="4.4" height="13.5" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+    <!-- Lower ergonomic grip sleeve -->
+    <rect x="27.6" y="37.5" width="6.8" height="16.2" rx="2.6" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.7"/>
+    <path d="M32.0 40.5 H34.4 V50.6 H32.0 C31.2 50.6 30.8 49.8 30.8 48.8 V42.3 C30.8 41.2 31.2 40.5 32.0 40.5 Z" fill="#1E293B"/>
+    <!-- Hammer head & curved ripping claw -->
+    <path d="M18.5 19.2 H23.5 L25.5 21.0 H36.0 C39.8 21.0 42.5 23.0 43.2 26.4 C40.5 24.8 38.2 24.8 35.8 26.2 L34.2 27.5 H27.8 L25.5 26.2 H23.5 L18.5 27.2 Z" fill="#64748B" stroke="#1E293B" stroke-width="1.7" stroke-linejoin="round"/>
+    <!-- Striking face highlight (#DC4C2E) -->
+    <rect x="15.8" y="18.6" width="3.2" height="9.2" rx="1" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.6"/>
+    <!-- Top neck highlight -->
+    <rect x="27.5" y="19.6" width="5.2" height="2.2" rx="0.8" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.3"/>
+  </g>
+</svg>

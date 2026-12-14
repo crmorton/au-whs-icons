@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Respiratory system diseases">
+  <title>M - Respiratory system diseases</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M27.8 23.2 C27.8 20.4 25.2 19.8 23 21.4 C17.2 25.6 12.2 34.5 11.8 43.8 C11.6 48.2 14.5 51 18.8 50.6 C22.5 50.2 25.4 48.6 27.2 47.4 C27.8 47 28.2 46.2 28.2 45.2 V24.5 C28.2 24 28 23.5 27.8 23.2 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M36.2 23.2 C36.2 20.4 38.8 19.8 41 21.4 C46.8 25.6 51.8 34.5 52.2 43.8 C52.4 48.2 49.5 51 45.2 50.6 C41.5 50.2 38.6 48.6 36.8 47.4 C36.2 47 35.8 46.2 35.8 45.2 V24.5 C35.8 24 36 23.5 36.2 23.2 Z" fill="#FDE8E1" stroke="#1E293B" stroke-width="2.6" stroke-linejoin="round"/>
+  <line x1="32" y1="12.5" x2="32" y2="27.8" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="29.8" y1="16.2" x2="34.2" y2="16.2" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="29.8" y1="20.2" x2="34.2" y2="20.2" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M32 27.5 L22.5 33.8 M24.8 32.3 L23.2 38.5 M23.5 33.2 L18.5 36.5" fill="none" stroke="#64748B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 27.5 L41.5 33.8 M39.2 32.3 L40.8 38.5 M40.5 33.2 L45.5 36.5" fill="none" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44.8" cy="40.5" r="1.9" fill="#DC4C2E"/>
+  <circle cx="39.8" cy="44.2" r="1.8" fill="#DC4C2E"/>
+  <circle cx="46.8" cy="45.2" r="1.5" fill="#DC4C2E"/>
+</svg>

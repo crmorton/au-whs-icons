@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="24 - Road transport">
+  <title>24 - Road transport</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Level road baseline -->
+  <line x1="10.5" y1="47.5" x2="53.5" y2="47.5" stroke="#1E293B" stroke-width="1.7" stroke-linecap="round"/>
+  <!-- Chassis & underbody fuel box -->
+  <rect x="13" y="39" width="26.5" height="4.2" rx="1" fill="#94A3B8" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Enclosed rigid delivery cargo box -->
+  <rect x="11" y="19.5" width="26.5" height="19.5" rx="1.4" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.7"/>
+  <!-- Forward truck cab (flush two-tone fill underneath outer outline) -->
+  <path d="M39.5 24 H47.2 L51.8 32.2 V43.2 H39.5 Z" fill="#1E293B"/>
+  <path d="M39.5 37.5 H52.5 V43.2 H39.5 Z" fill="#DC4C2E"/>
+  <path d="M39.5 24 H47.2 L51.8 32.2 V37.5 H52.5 V43.2 H39.5 Z" fill="none" stroke="#1E293B" stroke-width="1.7" stroke-linejoin="round"/>
+  <!-- Windshield & side door accent -->
+  <path d="M41.8 26.2 H46.2 L49.4 32.0 H41.8 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round"/>
+  <line x1="41.8" y1="34.8" x2="45.2" y2="34.8" stroke="#DC4C2E" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Rear and front wheels -->
+  <circle cx="20.5" cy="43.2" r="4.3" fill="#64748B" stroke="#1E293B" stroke-width="1.7"/>
+  <circle cx="20.5" cy="43.2" r="1.8" fill="#DC4C2E"/>
+  <circle cx="44.8" cy="43.2" r="4.3" fill="#64748B" stroke="#1E293B" stroke-width="1.7"/>
+  <circle cx="44.8" cy="43.2" r="1.8" fill="#DC4C2E"/>
+</svg>

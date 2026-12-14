@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Diseases of the muscle, tendon and related tissue">
+  <title>H4 - Diseases of the muscle, tendon and related tissue</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="17.5" cy="16.5" r="7" fill="#FFFFFF" stroke="#64748B" stroke-width="2.2"/>
+  <path d="M17.5 12.6 V16.5 L20.2 18.2" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(35 35) rotate(-45)">
+    <circle cx="-7.2" cy="0" r="7.8" fill="#FDE8E1"/>
+    <path d="M-11.5 9.6 Q-4 13.6 4.8 9.6" fill="none" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-9.8 13.4 Q-3.5 17 3.8 13.4" fill="none" stroke="#DC4C2E" stroke-width="2" stroke-linecap="round"/>
+    <path d="M-13.5 -2.2 H-16 C-16.8 -4.6 -19.6 -5.6 -21.2 -3.8 C-22.4 -2.4 -22 -0.6 -20.4 0 C-22 0.6 -22.4 2.4 -21.2 3.8 C-19.6 5.6 -16.8 4.6 -16 2.2 H-13.5 Z" fill="#1E293B"/>
+    <path d="M-14.2 -2.4 L-2.8 -3.4 V3.4 L-14.2 2.4 Z" fill="#DC4C2E"/>
+    <path d="M22.2 -2 L15.5 -3.2 V3.2 L22.2 2 C23.2 1.8 23.2 -1.8 22.2 -2 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-3.2 -3.4 C1.5 -8.2 11 -8.2 16 -3.2 V3.2 C11 8.2 1.5 8.2 -3.2 3.4 Z" fill="#1E293B"/>
+    <path d="M0.5 -2.2 Q6.5 -4.4 12.5 -2" fill="none" stroke="#64748B" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M0.5 2.2 Q6.5 4.4 12.5 2" fill="none" stroke="#64748B" stroke-width="1.3" stroke-linecap="round"/>
+  </g>
+</svg>

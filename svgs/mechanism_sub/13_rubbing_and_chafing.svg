@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Rubbing and chafing">
+  <title>13 - Rubbing and chafing</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Flanking wavy friction / heat lines -->
+  <g fill="none" stroke="#DC4C2E" stroke-width="2" stroke-linecap="round">
+    <path d="M12.5 34.5 Q14.8 33 15.5 35.5 T18.5 36.5"/>
+    <path d="M11 39.5 Q13.3 38 14 40.5 T17 41.5"/>
+    <path d="M35.5 13 Q37.8 14.5 36.5 17 T37.5 20.5"/>
+    <path d="M40.5 11.5 Q42.8 13 41.5 15.5 T42.5 19"/>
+  </g>
+  <!-- Angled 4-finger + thumb open hand -->
+  <g transform="translate(26 27) rotate(-38)">
+    <g fill="#1E293B">
+      <rect x="-4" y="7.5" width="8" height="7" rx="1.5"/>
+      <rect x="-6.4" y="-1" width="12.8" height="10" rx="3.2"/>
+      <rect x="-6.2" y="-10" width="2.3" height="10.5" rx="1.15"/>
+      <rect x="-2.9" y="-11.8" width="2.3" height="12.3" rx="1.15"/>
+      <rect x="0.4" y="-10.6" width="2.3" height="11.1" rx="1.15"/>
+      <rect x="3.7" y="-8.2" width="2.3" height="8.7" rx="1.15"/>
+    </g>
+    <!-- Thumb on upper-right -->
+    <line x1="5.6" y1="5" x2="10.4" y2="1" stroke="#1E293B" stroke-width="2.9" stroke-linecap="round"/>
+    <!-- Red chafing / friction burn zigzag across palm -->
+    <path d="M-5.2 3.2 L-2.6 0.8 L0 3.6 L2.6 0.8 L5.2 3.2" fill="none" stroke="#DC4C2E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Diagonal braided rope & parallel bidirectional rubbing arrow -->
+  <g transform="rotate(-45 33 33)">
+    <line x1="8" y1="33" x2="58" y2="33" stroke="#F8FAFC" stroke-width="7.8" stroke-linecap="round"/>
+    <line x1="8" y1="33" x2="58" y2="33" stroke="#64748B" stroke-width="4.8" stroke-linecap="round"/>
+    <g stroke="#F8FAFC" stroke-width="1.4" stroke-linecap="round">
+      <line x1="12" y1="35" x2="14.8" y2="31"/>
+      <line x1="17.5" y1="35" x2="20.3" y2="31"/>
+      <line x1="23" y1="35" x2="25.8" y2="31"/>
+      <line x1="28.5" y1="35" x2="31.3" y2="31"/>
+      <line x1="34" y1="35" x2="36.8" y2="31"/>
+      <line x1="39.5" y1="35" x2="42.3" y2="31"/>
+      <line x1="45" y1="35" x2="47.8" y2="31"/>
+      <line x1="50.5" y1="35" x2="53.3" y2="31"/>
+    </g>
+    <!-- Parallel bidirectional friction arrow below rope -->
+    <line x1="22" y1="43" x2="44" y2="43" stroke="#DC4C2E" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M25.5 40 L21.5 43 L25.5 46" fill="none" stroke="#DC4C2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M40.5 40 L44.5 43 L40.5 46" fill="none" stroke="#DC4C2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

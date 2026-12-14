@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Contact with, or exposure to, biological factors of non-human origin">
+  <title>71 - Contact with, or exposure to, biological factors of non-human origin</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Non-human / animal origin paw print badge -->
+  <g fill="#64748B">
+    <path d="M42.2 23.2 C42.2 20.8 44.2 19.2 46.5 19.2 C48.8 19.2 50.8 20.8 50.8 23.2 C50.8 24.8 49.4 25.6 47.8 25.2 C47 25 46 25 45.2 25.2 C43.6 25.6 42.2 24.8 42.2 23.2 Z"/>
+    <ellipse cx="40.5" cy="18.2" rx="1.7" ry="2.2" transform="rotate(-22 40.5 18.2)"/>
+    <ellipse cx="44.2" cy="14.5" rx="1.7" ry="2.3" transform="rotate(-8 44.2 14.5)"/>
+    <ellipse cx="48.8" cy="14.5" rx="1.7" ry="2.3" transform="rotate(8 48.8 14.5)"/>
+    <ellipse cx="52.5" cy="18.2" rx="1.7" ry="2.2" transform="rotate(22 52.5 18.2)"/>
+  </g>
+  <!-- Primary micro-organism / pathogen -->
+  <g stroke="#1E293B" stroke-width="2.3" stroke-linecap="round">
+    <line x1="25.5" y1="24" x2="25.5" y2="51"/>
+    <line x1="12" y1="37.5" x2="39" y2="37.5"/>
+    <line x1="16" y1="28" x2="35" y2="47"/>
+    <line x1="35" y1="28" x2="16" y2="47"/>
+  </g>
+  <g fill="#DC4C2E">
+    <circle cx="25.5" cy="24" r="1.9"/>
+    <circle cx="25.5" cy="51" r="1.9"/>
+    <circle cx="12" cy="37.5" r="1.9"/>
+    <circle cx="39" cy="37.5" r="1.9"/>
+    <circle cx="16" cy="28" r="1.9"/>
+    <circle cx="35" cy="47" r="1.9"/>
+    <circle cx="35" cy="28" r="1.9"/>
+    <circle cx="16" cy="47" r="1.9"/>
+  </g>
+  <circle cx="25.5" cy="37.5" r="8.5" fill="#FDE8E1" stroke="#1E293B" stroke-width="2.5"/>
+  <circle cx="23" cy="35.3" r="2.1" fill="#DC4C2E"/>
+  <circle cx="28.6" cy="39.5" r="1.7" fill="#DC4C2E"/>
+  <circle cx="24.2" cy="41.2" r="1.1" fill="#1E293B"/>
+</svg>

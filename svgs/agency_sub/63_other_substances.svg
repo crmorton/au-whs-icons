@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="63 - Other substances">
+  <title>63 - Other substances</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Standardised upper-right Other (...) pill badge -->
+  <rect x="37.5" y="11" width="17" height="10.5" rx="5.25" fill="#64748B"/>
+  <circle cx="42" cy="16.25" r="1.4" fill="#F8FAFC"/>
+  <circle cx="46" cy="16.25" r="1.4" fill="#F8FAFC"/>
+  <circle cx="50" cy="16.25" r="1.4" fill="#F8FAFC"/>
+  <!-- Rising steam / vapour / dust waves -->
+  <path d="M23.5 28.5 C25.2 25.5 21.8 22.8 23.5 19.5" fill="none" stroke="#64748B" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M29.5 27.5 C31.5 24.0 27.5 20.8 29.5 16.5" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M35.5 28.5 C37.2 25.5 33.8 22.8 35.5 19.5" fill="none" stroke="#64748B" stroke-width="1.7" stroke-linecap="round"/>
+  <!-- Left secondary droplet -->
+  <path d="M18.2 31.2 C18.2 31.2 13.4 37.2 13.4 40.2 C13.4 42.8 15.5 44.8 18.2 44.8 C20.9 44.8 23.0 42.8 23.0 40.2 C23.0 37.2 18.2 31.2 18.2 31.2 Z" fill="#64748B" stroke="#1E293B" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M16.2 40.2 C16.2 41.4 16.8 42.2 17.8 42.6" fill="none" stroke="#E2E8F0" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Right secondary droplet -->
+  <path d="M44.2 28.8 C44.2 28.8 38.8 35.6 38.8 39.2 C38.8 42.2 41.2 44.5 44.2 44.5 C47.2 44.5 49.6 42.2 49.6 39.2 C49.6 35.6 44.2 28.8 44.2 28.8 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M41.8 39.2 C41.8 40.6 42.5 41.5 43.6 42.0" fill="none" stroke="#F8FAFC" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Center primary liquid droplet (#DC4C2E highlight) -->
+  <path d="M30.5 31.8 C30.5 31.8 23.2 40.6 23.2 45.2 C23.2 49.2 26.4 52.0 30.5 52.0 C34.6 52.0 37.8 49.2 37.8 45.2 C37.8 40.6 30.5 31.8 30.5 31.8 Z" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M26.6 45.2 C26.6 47.4 27.8 48.8 29.4 49.4" fill="none" stroke="#FDE8E1" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

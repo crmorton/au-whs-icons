@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="F - Female">
+  <title>F - Female</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Venus lower cross (#DC4C2E focal accent) -->
+  <line x1="32" y1="38.0" x2="32" y2="51.0" stroke="#DC4C2E" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="25.5" y1="45.2" x2="38.5" y2="45.2" stroke="#DC4C2E" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Locked geometric gender ring -->
+  <circle cx="32" cy="26.5" r="11.5" fill="#FDE8E1" stroke="#1E293B" stroke-width="2.4"/>
+  <circle cx="32" cy="26.5" r="6.0" fill="#F8FAFC"/>
+</svg>

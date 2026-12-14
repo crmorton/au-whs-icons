@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="13 - Ear">
+  <title>13 - Ear</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M15.5 12 C12.5 20.5 13 31 17 40 C19 44.5 20 48.2 20 52 H48 C48 44 48 18 48 12 Z" fill="#E2E8F0" opacity="0.7"/>
+  <path d="M15.5 12 C12.5 20.5 13 31 17 40 C19 44.5 20 48.2 20 52" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M25.5 24 C25.5 16.5 31 13 37 13.5 C43.5 14 47.5 19.5 47 26.5 C46.6 32.5 43 35.5 41.5 40.5 C40.5 44.5 37.5 49 32.5 49 C28.2 49 25.5 45.8 25.8 41.5 C24.5 36 24.5 29.5 25.5 24 Z" fill="#FDE8E1"/>
+  <path d="M25.5 24 C25.5 16.5 31 13 37 13.5 C43.5 14 47.5 19.5 47 26.5 C46.6 32.5 43 35.5 41.5 40.5 C40.5 44.5 37.5 49 32.5 49 C28.2 49 25.5 45.8 25.8 41.5" fill="none" stroke="#1E293B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 25.5 C30.6 20.5 34.5 18.2 38.2 19 C41.8 19.8 43 23.8 41.8 27.8 C40.8 30.8 38.2 32.2 37.6 35.5" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M31.6 31.5 C31.6 27.6 35.5 25.8 38 28 C39.6 29.4 39 32.4 36.8 34.2 C38.2 36.2 38.4 39.2 36.2 41.2 C34.2 42.8 31.4 41.8 30.8 39.4 C30.4 37.8 31.8 36.4 31.8 34.6 Z" fill="#DC4C2E" stroke="#1E293B" stroke-width="2" stroke-linejoin="round"/>
+</svg>

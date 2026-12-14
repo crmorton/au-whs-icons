@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="31 - Workshop and worksite tools and equipment">
+  <title>31 - Workshop and worksite tools and equipment</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Standardised upper-left powered badge -->
+  <circle cx="15.5" cy="15.5" r="5.5" fill="#FDE8E1" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M16.4 12.0 L13.4 16.0 H15.6 L14.6 19.0 L17.6 15.0 H15.4 Z" fill="#DC4C2E"/>
+  <!-- Auxiliary vertical top handle -->
+  <rect x="31.5" y="29" width="3" height="4.5" fill="#94A3B8" stroke="#1E293B" stroke-width="1.4"/>
+  <rect x="30.2" y="20.2" width="5.6" height="9.2" rx="1.6" fill="#64748B" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="29.4" y="29" width="7.2" height="2" rx="0.8" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.3"/>
+  <!-- Rear cord boot & trigger paddle (#DC4C2E) -->
+  <line x1="10.5" y1="36.5" x2="14.2" y2="36.5" stroke="#1E293B" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M21 40.5 H26.2 L25.2 43.2 H21.6 Z" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.3" stroke-linejoin="round"/>
+  <!-- Angle grinder motor housing & rear grip -->
+  <path d="M14.5 34.5 L24 33.2 V40.8 L14.5 39.2 Z" fill="#1E293B" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M24 33.2 L34.5 32.5 V41.2 L24 40.8 Z" fill="#64748B" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M34.5 32.5 H39.5 V41.2 H34.5 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Spinning abrasive cutting disc (#DC4C2E focal element) -->
+  <circle cx="43.2" cy="39.8" r="8.4" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.6"/>
+  <circle cx="43.2" cy="39.8" r="5.6" fill="none" stroke="#FDE8E1" stroke-width="1.2"/>
+  <!-- Protective upper wheel guard hood -->
+  <path d="M33.6 44.2 A10.5 10.5 0 0 1 51.8 33.8 L43.2 39.8 Z" fill="#1E293B" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Disc arbor flange & lock nut -->
+  <circle cx="43.2" cy="39.8" r="3.1" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.4"/>
+  <circle cx="43.2" cy="39.8" r="1.2" fill="#1E293B"/>
+</svg>

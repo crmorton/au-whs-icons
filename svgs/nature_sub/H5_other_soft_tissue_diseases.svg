@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Other soft tissue diseases">
+  <title>H5 - Other soft tissue diseases</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="17.5" cy="16.5" r="7" fill="#FFFFFF" stroke="#64748B" stroke-width="2.2"/>
+  <path d="M17.5 12.6 V16.5 L20.2 18.2" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13 31.5 C21 31.5 27.5 27.2 35.5 27.2 C43.5 27.2 46.5 31.5 52 31.5 V34.8 C46.5 34.8 43.5 30.8 35.5 30.8 C27.5 30.8 21 34.8 13 34.8 Z" fill="#CBD5E1"/>
+  <path d="M13 34.8 C21 34.8 27.5 30.8 35.5 30.8 C43.5 30.8 46.5 34.8 52 34.8 V43.2 C46.5 43.2 43.5 47.2 35.5 47.2 C27.5 47.2 21 43.2 13 43.2 Z" fill="#FDE8E1"/>
+  <path d="M13 43.2 C21 43.2 27.5 47.2 35.5 47.2 C43.5 47.2 46.5 43.2 52 43.2 V46.5 C46.5 46.5 43.5 50.8 35.5 50.8 C27.5 50.8 21 46.5 13 46.5 Z" fill="#CBD5E1"/>
+  <path d="M13 31.5 C21 31.5 27.5 27.2 35.5 27.2 C43.5 27.2 46.5 31.5 52 31.5" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M13 34.8 C21 34.8 27.5 30.8 35.5 30.8 C43.5 30.8 46.5 34.8 52 34.8" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M13 43.2 C21 43.2 27.5 47.2 35.5 47.2 C43.5 47.2 46.5 43.2 52 43.2" fill="none" stroke="#64748B" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M13 46.5 C21 46.5 27.5 50.8 35.5 50.8 C43.5 50.8 46.5 46.5 52 46.5" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="35.5" cy="39" r="5.6" fill="#FDE8E1" stroke="#DC4C2E" stroke-width="1.8"/>
+  <circle cx="35.5" cy="39" r="3.2" fill="#DC4C2E"/>
+</svg>

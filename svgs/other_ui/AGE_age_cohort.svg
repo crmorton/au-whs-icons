@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AGE - Age Cohort">
+  <title>AGE - Age Cohort</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Soft wide backdrop aura behind cohort -->
+  <ellipse cx="32" cy="34" rx="18" ry="15" fill="#FDE8E1"/>
+  <!-- Left cohort member (shorter stature, sleek bust) -->
+  <path d="M10.8 50.5 C11.2 44.2 13.4 41.8 17.8 41.0 C21.2 41.6 23.4 44.0 24.0 50.5 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M14.2 32.8 C14.2 29.8 15.8 28.0 18.0 28.0 C20.2 28.0 21.8 29.8 21.8 32.8 C21.8 35.8 20.1 38.2 18.0 38.2 C15.9 38.2 14.2 35.8 14.2 32.8 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.6"/>
+  <!-- Right cohort member (mid stature, mid-slate depth) -->
+  <path d="M40.0 50.5 C40.6 42.6 42.8 39.2 46.2 38.6 C50.4 39.2 52.8 42.4 53.2 50.5 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M42.0 29.0 C42.0 25.8 43.8 23.8 46.2 23.8 C48.6 23.8 50.4 25.8 50.4 29.0 C50.4 32.2 48.5 34.8 46.2 34.8 C43.9 34.8 42.0 32.2 42.0 29.0 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="1.6"/>
+  <!-- Central primary cohort member (tallest foreground, #DC4C2E focal garment) -->
+  <path d="M21.2 50.5 C21.8 41.2 25.0 37.2 29.0 36.2 L32.0 39.6 L35.0 36.2 C39.0 37.2 42.2 41.2 42.8 50.5 Z" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.7" stroke-linejoin="round"/>
+  <!-- Neck & clean anatomical oval head -->
+  <path d="M29.0 32.6 V36.2 L32.0 39.6 L35.0 36.2 V32.6 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M26.6 24.4 C26.6 20.4 28.8 17.8 32.0 17.8 C35.2 17.8 37.4 20.4 37.4 24.4 C37.4 28.4 35.0 32.4 32.0 32.4 C29.0 32.4 26.6 28.4 26.6 24.4 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.7"/>
+  <!-- Crisp cohort baseline -->
+  <line x1="10.2" y1="50.5" x2="53.8" y2="50.5" stroke="#1E293B" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

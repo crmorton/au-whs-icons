@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Work pressure">
+  <title>84 - Work pressure</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Three bold downward pressure arrows -->
+  <g fill="none" stroke="#DC4C2E" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="20" y1="9" x2="20" y2="15"/>
+    <path d="M17.5 13 L20 15.8 L22.5 13"/>
+    <line x1="31" y1="9" x2="31" y2="15"/>
+    <path d="M28.5 13 L31 15.8 L33.5 13"/>
+    <line x1="42" y1="9" x2="42" y2="15"/>
+    <path d="M39.5 13 L42 15.8 L44.5 13"/>
+  </g>
+  <!-- Heavy pressing weight bar -->
+  <rect x="15" y="18.2" width="32" height="4.8" rx="1.8" fill="#64748B"/>
+  <!-- Centered head bust compressed directly beneath pressure load -->
+  <path d="M21.5 52 C22.8 49.8 24.2 48.6 24.2 46.2 C20.2 43.8 18.2 39.4 18.2 34.4 C18.2 27.4 23.6 24.5 30.8 24.5 C37 24.5 40.8 27.8 41.2 33.4 L43.6 37.8 C44 38.6 43.4 39.6 42.4 39.6 H41 L40.7 42.8 C40.4 45 38.6 46.5 36 46.5 H33.8 V47.8 C33.8 49.6 35 50.8 37 52 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="29.5" cy="33.5" rx="6.8" ry="5.2" fill="#FDE8E1"/>
+  <!-- Compressed tension pulse inside mind -->
+  <path d="M24.5 33.4 L27 31.2 L29.5 34.6 L32 31.2 L34.5 33.4" fill="none" stroke="#DC4C2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="91 - Non-physical agencies">
+  <title>91 - Non-physical agencies</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Exact Group 8 right-facing head bust base -->
+  <path d="M21 51 C22.5 48.2 24.5 46.8 24.5 43.8 C19.5 40.8 17 35.2 17 28.8 C17 19.8 24 14 33.5 14 C41.5 14 46.5 19 47 26.5 L50 32.2 C50.5 33.2 49.8 34.4 48.6 34.4 H46.8 L46.4 38.8 C46.1 41.8 43.8 43.8 40.5 43.8 H37.5 V45.5 C37.5 48 39 49.5 41.5 51 Z" fill="#F8FAFC"/>
+  <!-- Soft internal psychosocial mind aura (zero external rays, zero anatomical brain) -->
+  <circle cx="32.2" cy="27.8" r="10.4" fill="#FDE8E1"/>
+  <!-- Clean #DC4C2E speech/thought bubble with 3 minimal dots inside mind -->
+  <path d="M24.2 26.8 C24.2 23.0 27.9 20.2 32.4 20.2 C36.9 20.2 40.6 23.0 40.6 26.8 C40.6 30.6 36.9 33.4 32.4 33.4 C31.0 33.4 29.7 33.1 28.6 32.6 L24.6 34.5 L26.0 30.7 C24.9 29.6 24.2 28.3 24.2 26.8 Z" fill="#DC4C2E"/>
+  <circle cx="28.8" cy="26.8" r="1.3" fill="#F8FAFC"/>
+  <circle cx="32.4" cy="26.8" r="1.3" fill="#F8FAFC"/>
+  <circle cx="36.0" cy="26.8" r="1.3" fill="#F8FAFC"/>
+  <!-- Exact Group 8 head bust outer stroke (2.8px) -->
+  <path d="M21 51 C22.5 48.2 24.5 46.8 24.5 43.8 C19.5 40.8 17 35.2 17 28.8 C17 19.8 24 14 33.5 14 C41.5 14 46.5 19 47 26.5 L50 32.2 C50.5 33.2 49.8 34.4 48.6 34.4 H46.8 L46.4 38.8 C46.1 41.8 43.8 43.8 40.5 43.8 H37.5 V45.5 C37.5 48 39 49.5 41.5 51 Z" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linejoin="round"/>
+</svg>

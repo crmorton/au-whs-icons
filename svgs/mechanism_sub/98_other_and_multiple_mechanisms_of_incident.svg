@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Other and multiple mechanisms of incident">
+  <title>98 - Other and multiple mechanisms of incident</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Standard "other" pill badge -->
+  <rect x="37.5" y="11" width="17" height="10.5" rx="5.25" fill="#64748B"/>
+  <circle cx="41.5" cy="16.25" r="1.4" fill="#F8FAFC"/>
+  <circle cx="46" cy="16.25" r="1.4" fill="#F8FAFC"/>
+  <circle cx="50.5" cy="16.25" r="1.4" fill="#F8FAFC"/>
+  <!-- Central multi-mechanism incident node -->
+  <circle cx="28" cy="35" r="7.5" fill="#FDE8E1"/>
+  <circle cx="28" cy="35" r="4.2" fill="#DC4C2E"/>
+  <!-- Three converging directional mechanism arrows -->
+  <g fill="none" stroke="#1E293B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="13.5" y1="20.5" x2="21.2" y2="28.2"/>
+    <path d="M17.5 28.5 L21.5 28.5 L21.5 24.5"/>
+    <line x1="13.5" y1="49.5" x2="21.2" y2="41.8"/>
+    <path d="M17.5 41.5 L21.5 41.5 L21.5 45.5"/>
+    <line x1="50.5" y1="35" x2="37.2" y2="35"/>
+    <path d="M40.5 31.8 L36.8 35 L40.5 38.2"/>
+  </g>
+</svg>

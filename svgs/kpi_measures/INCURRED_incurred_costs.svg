@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="INCURRED - Incurred Costs">
+  <title>INCURRED - Incurred Costs</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Clean baseline -->
+  <line x1="13" y1="50.5" x2="51" y2="50.5" stroke="#1E293B" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Stacked isometric #E2E8F0 currency coins -->
+  <path d="M18.5 40.5 V44.8 C18.5 47.8 24.5 50.2 32.0 50.2 C39.5 50.2 45.5 47.8 45.5 44.8 V40.5 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M18.5 35.8 V40.5 C18.5 43.5 24.5 45.8 32.0 45.8 C39.5 45.8 45.5 43.5 45.5 40.5 V35.8 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M18.5 31.0 V35.8 C18.5 38.8 24.5 41.2 32.0 41.2 C39.5 41.2 45.5 38.8 45.5 35.8 V31.0 Z" fill="#94A3B8" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M18.5 26.2 V31.0 C18.5 34.0 24.5 36.4 32.0 36.4 C39.5 36.4 45.5 34.0 45.5 31.0 V26.2 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M18.5 21.4 V26.2 C18.5 29.2 24.5 31.6 32.0 31.6 C39.5 31.6 45.5 29.2 45.5 26.2 V21.4 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Crown top coin face (#DC4C2E focal accent + geometric $) -->
+  <ellipse cx="32.0" cy="21.4" rx="13.5" ry="6.4" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.7"/>
+  <line x1="32.0" y1="16.8" x2="32.0" y2="26.0" stroke="#F8FAFC" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M35.2 18.8 C34.4 18.0 33.2 17.6 31.9 17.6 C30.0 17.6 28.8 18.3 28.8 19.3 C28.8 20.3 29.9 20.8 32.0 21.2 C34.1 21.6 35.4 22.2 35.4 23.3 C35.4 24.3 34.0 25.0 32.0 25.0 C30.4 25.0 29.1 24.5 28.5 23.7" fill="none" stroke="#F8FAFC" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

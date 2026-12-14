@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Stepping, kneeling or sitting on objects">
+  <title>03 - Stepping, kneeling or sitting on objects</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Floor -->
+  <line x1="10" y1="50" x2="54" y2="50" stroke="#64748B" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Downward stepping motion arrow -->
+  <line x1="39" y1="12" x2="39" y2="23" stroke="#DC4C2E" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M35.5 19.5 L39 23.5 L42.5 19.5" fill="none" stroke="#DC4C2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Work boot stepping down -->
+  <path d="M17 20 H28 C28.5 24.5 30 26.8 33 27.8 L43.5 31.2 C46 32.5 45.5 37 42 37 H27 L26 38 H19 C17.8 38 17 37.2 17 36 Z" fill="#1E293B"/>
+  <!-- Sharp protruding hazard object on floor -->
+  <path d="M27 50 L30 46.5 L34 40 L38 46.5 L41 50 Z" fill="#64748B"/>
+  <path d="M31.5 44 L34 40 L36.5 44 Z" fill="#DC4C2E"/>
+  <!-- Impact / pain ticks beside hazard point -->
+  <line x1="28" y1="41.5" x2="23.5" y2="43" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="40" y1="41.5" x2="44.5" y2="43" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

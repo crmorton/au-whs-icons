@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Exposure to single, sudden sound">
+  <title>31 - Exposure to single, sudden sound</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Sudden acoustic bang starburst -->
+  <polygon points="24.5,32 20.1,33.5 21,38.1 17.5,35 14,38.1 14.9,33.5 10.5,32 14.9,30.5 14,25.9 17.5,29 21,25.9 20.1,30.5" fill="#DC4C2E"/>
+  <circle cx="17.5" cy="32" r="1.6" fill="#F8FAFC"/>
+  <!-- Single heavy acoustic shockwave arc -->
+  <path d="M27.9 22.6 A14 14 0 0 1 27.9 41.4" fill="none" stroke="#DC4C2E" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Stylized human ear -->
+  <path d="M36 25 C36 17.5 42.5 13.5 48.2 16.2 C53.2 18.5 54 25 51 31.2 C49 35.2 46.5 37.5 45.5 42 C44.5 46.8 40.8 49.5 37 48.8 C34.5 48.3 33.5 45.8 34 43.2" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 25.5 C40 21 44.5 19.2 47.2 21.5 C49.5 23.5 48.5 28 45.2 30.8 C42.8 32.8 41.5 35 41.5 37.8 C41.5 40 39.8 41.5 38 41" fill="none" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

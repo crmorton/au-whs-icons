@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Fractures">
+  <title>B - Fractures</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <g transform="translate(32 32) rotate(-45)">
+    <ellipse cx="0" cy="0" rx="7" ry="9" fill="#FDE8E1"/>
+    <path d="M-2.8 -3.6 H-12.5 C-13.5 -6.6 -16.8 -7.8 -18.8 -5.6 C-20.4 -3.8 -19.8 -0.8 -17.6 0.6 C-19.8 2 -20.4 5 -18.8 6.8 C-16.8 9 -13.5 7.8 -12.5 4.8 H-4.2 L-2.2 1.8 L-4.4 -0.8 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M4.2 -4.8 H12.5 C13.5 -7.8 16.8 -9 18.8 -6.8 C20.4 -5 19.8 -2 17.6 -0.6 C19.8 0.8 20.4 3.8 18.8 5.6 C16.8 7.8 13.5 6.6 12.5 3.6 H2.8 L4.4 0.8 L2.2 -1.8 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1.2 -6.5 L-1.2 -1.4 L1.2 1.4 L-1.2 6.5" fill="none" stroke="#DC4C2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="-2.5" y1="-10.5" x2="-4.2" y2="-13.8" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="2.5" y1="-10.5" x2="4.2" y2="-13.8" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="-2.5" y1="10.5" x2="-4.2" y2="13.8" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="2.5" y1="10.5" x2="4.2" y2="13.8" stroke="#DC4C2E" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

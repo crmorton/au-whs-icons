@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Contact with, or exposure to, biological factors of human origin">
+  <title>72 - Contact with, or exposure to, biological factors of human origin</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Human origin head & shoulders silhouette badge -->
+  <circle cx="46.5" cy="14.2" r="3.8" fill="#64748B"/>
+  <path d="M39.5 25.2 C39.5 21.2 42.6 18.8 46.5 18.8 C50.4 18.8 53.5 21.2 53.5 25.2 Z" fill="#64748B"/>
+  <!-- Primary micro-organism / pathogen -->
+  <g stroke="#1E293B" stroke-width="2.3" stroke-linecap="round">
+    <line x1="25.5" y1="24" x2="25.5" y2="51"/>
+    <line x1="12" y1="37.5" x2="39" y2="37.5"/>
+    <line x1="16" y1="28" x2="35" y2="47"/>
+    <line x1="35" y1="28" x2="16" y2="47"/>
+  </g>
+  <g fill="#DC4C2E">
+    <circle cx="25.5" cy="24" r="1.9"/>
+    <circle cx="25.5" cy="51" r="1.9"/>
+    <circle cx="12" cy="37.5" r="1.9"/>
+    <circle cx="39" cy="37.5" r="1.9"/>
+    <circle cx="16" cy="28" r="1.9"/>
+    <circle cx="35" cy="47" r="1.9"/>
+    <circle cx="35" cy="28" r="1.9"/>
+    <circle cx="16" cy="47" r="1.9"/>
+  </g>
+  <circle cx="25.5" cy="37.5" r="8.5" fill="#FDE8E1" stroke="#1E293B" stroke-width="2.5"/>
+  <circle cx="23" cy="35.3" r="2.1" fill="#DC4C2E"/>
+  <circle cx="28.6" cy="39.5" r="1.7" fill="#DC4C2E"/>
+  <circle cx="24.2" cy="41.2" r="1.1" fill="#1E293B"/>
+</svg>

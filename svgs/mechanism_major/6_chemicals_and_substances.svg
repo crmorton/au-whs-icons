@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Chemicals and other substances">
+  <title>6 - Chemicals and other substances</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Rising fumes / bubbles -->
+  <circle cx="31" cy="17" r="1.6" fill="#DC4C2E"/>
+  <circle cx="36" cy="13" r="2.3" fill="#FDE8E1" stroke="#DC4C2E" stroke-width="1.8"/>
+  <circle cx="27.5" cy="11.5" r="1.5" fill="#DC4C2E"/>
+  <!-- Reactive liquid -->
+  <path d="M21.3 38 Q26.5 35.8 32 38 T42.7 38 L48.5 47.2 C49.5 48.9 48.3 51 46.3 51 H17.7 C15.7 51 14.5 48.9 15.5 47.2 Z" fill="#DC4C2E"/>
+  <circle cx="27" cy="45" r="2.1" fill="#F8FAFC"/>
+  <circle cx="36.5" cy="42.5" r="1.7" fill="#F8FAFC"/>
+  <circle cx="32.5" cy="47.2" r="1.2" fill="#F8FAFC"/>
+  <!-- Erlenmeyer flask outline -->
+  <path d="M27 21 V29 L15.5 47.2 C14.5 48.9 15.7 51 17.7 51 H46.3 C48.3 51 49.5 48.9 48.5 47.2 L37 29 V21" fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="24" y1="21" x2="40" y2="21" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+</svg>

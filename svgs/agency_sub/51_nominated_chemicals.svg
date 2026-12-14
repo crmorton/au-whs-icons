@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="51 - Nominated chemicals">
+  <title>51 - Nominated chemicals</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Soft circular aura behind bottle -->
+  <circle cx="32" cy="34.5" r="17.5" fill="#FDE8E1"/>
+  <!-- Stoppered glass chemical reagent bottle -->
+  <path d="M27.2 13 H36.8 L35.8 18.2 H28.2 Z" fill="#64748B" stroke="#1E293B" stroke-width="1.7" stroke-linejoin="round"/>
+  <rect x="25.8" y="18.2" width="12.4" height="3.2" rx="1.2" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.6"/>
+  <path d="M28.2 21.4 H35.8 V24.5 C40.2 25.8 43 28.8 43 32.8 V47.5 C43 49.4 41.5 50.8 39.6 50.8 H24.4 C22.5 50.8 21 49.4 21 47.5 V32.8 C21 28.8 23.8 25.8 28.2 24.5 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Prominent #DC4C2E chemical hazard diamond -->
+  <polygon points="32,29.5 39.8,37.3 32,45.1 24.2,37.3" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

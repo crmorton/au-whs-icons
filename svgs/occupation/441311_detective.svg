@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="441312 - Police Officer">
+  <title>441312 - Police Officer</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Tailored uniform shoulders & shirt -->
+  <path d="M12.0 52.5 L13.8 43.4 C14.4 40.8 16.4 39.4 26.8 36.8 H37.2 C47.6 39.4 49.6 40.8 50.2 43.4 L52.0 52.5 Z" fill="#E2E8F0"/>
+  <path d="M12.0 52.5 L13.8 43.4 C14.4 40.8 16.4 39.4 26.8 36.8 M37.2 36.8 C47.6 39.4 49.6 40.8 50.2 43.4 L52.0 52.5" fill="none" stroke="#1E293B" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Poised visible neck descending into open V-collar & placket -->
+  <path d="M27.4 34.4 V37.6 L32.0 46.2 L36.6 37.6 V34.4 Z" fill="#E2E8F0"/>
+  <polyline points="27.4,34.4 27.4,37.6 32.0,46.2 36.6,37.6 36.6,34.4" fill="none" stroke="#1E293B" stroke-width="1.2" stroke-linejoin="round"/>
+  <line x1="32.0" y1="46.2" x2="32.0" y2="52.5" stroke="#1E293B" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Two crisp closed 4-point folded uniform shirt collar flaps -->
+  <polygon points="27.4,36.8 24.8,38.8 23.4,45.2 29.8,42.2" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.15" stroke-linejoin="round"/>
+  <polygon points="36.6,36.8 39.2,38.8 40.6,45.2 34.2,42.2" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.15" stroke-linejoin="round"/>
+  <!-- Chest police badge top peeking lower-right -->
+  <path d="M38.2 52.5 V49.6 L41.2 48.8 L44.2 49.6 V52.5" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Sleek tapered face & ears -->
+  <path d="M23.8 24.8 C22.2 25.0 22.0 28.0 23.6 29.4 C24.6 33.4 28.0 36.4 32.0 36.4 C36.0 36.4 39.4 33.4 40.4 29.4 C42.0 28.0 41.8 25.0 40.2 24.8 V22.2 H23.8 Z" fill="#E2E8F0" stroke="#1E293B" stroke-width="1.35" stroke-linejoin="round"/>
+  <!-- Australian peaked police cap crown -->
+  <path d="M21.6 21.0 C18.6 18.6 19.4 13.4 25.2 11.6 C29.4 10.4 34.6 10.4 38.8 11.6 C44.6 13.4 45.4 18.6 42.4 21.0 Z" fill="#64748B" stroke="#1E293B" stroke-width="1.35" stroke-linejoin="round"/>
+  <!-- Sillitoe tartan chequered cap band -->
+  <path d="M22.0 20.8 C26.5 18.8 37.5 18.8 42.0 20.8 V23.8 C37.5 22.2 26.5 22.2 22.0 23.8 Z" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M23.4 20.5 H26.1 V22.2 H23.4 Z M28.8 19.6 H31.5 V21.4 H28.8 Z M34.2 19.6 H36.9 V21.4 H34.2 Z M39.4 20.5 H41.6 V22.2 H39.4 Z M26.1 21.6 H28.8 V23.0 H26.1 Z M31.5 21.2 H34.2 V22.6 H31.5 Z M36.9 21.6 H39.4 V23.0 H36.9 Z" fill="#1E293B"/>
+  <!-- Glossy dark curved cap visor -->
+  <path d="M22.0 23.6 C26.5 21.8 37.5 21.8 42.0 23.6 C40.6 26.4 36.6 27.4 32.0 27.4 C27.4 27.4 23.4 26.4 22.0 23.6 Z" fill="#1E293B"/>
+  <!-- 7-point Australian police cap star badge (#DC4C2E focal accent) -->
+  <polygon points="32,11.8 33.2,13.8 35.4,13.6 34.2,15.6 35.4,17.4 33.2,17.2 32,19.2 30.8,17.2 28.6,17.4 29.8,15.6 28.6,13.6 30.8,13.8" fill="#DC4C2E" stroke="#1E293B" stroke-width="1.0" stroke-linejoin="round"/>
+</svg>

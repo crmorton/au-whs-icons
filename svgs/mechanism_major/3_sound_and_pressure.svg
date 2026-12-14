@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Sound and pressure">
+  <title>3 - Sound and pressure</title>
+  <rect id="card-bg" x="2" y="2" width="60" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Concentric acoustic / pressure waves -->
+  <circle cx="12" cy="32" r="2.6" fill="#DC4C2E"/>
+  <path d="M16.5 27.5 A6.5 6.5 0 0 1 16.5 36.5" fill="none" stroke="#DC4C2E" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M20.8 23.2 A12.5 12.5 0 0 1 20.8 40.8" fill="none" stroke="#DC4C2E" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M25.2 18.8 A18.5 18.5 0 0 1 25.2 45.2" fill="none" stroke="#DC4C2E" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Stylized human ear -->
+  <path d="M35 25 C35 17.5 41.5 13.5 47.2 16.2 C52.2 18.5 53 25 50 31.2 C48 35.2 45.5 37.5 44.5 42 C43.5 46.8 39.8 49.5 36 48.8 C33.5 48.3 32.5 45.8 33 43.2" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39 25.5 C39 21 43.5 19.2 46.2 21.5 C48.5 23.5 47.5 28 44.2 30.8 C41.8 32.8 40.5 35 40.5 37.8 C40.5 40 38.8 41.5 37 41" fill="none" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
