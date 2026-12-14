@@ -1,0 +1,17 @@
+{
+  "$schema": "./theme.schema.json",
+  "id": "comcare_orange",
+  "name": "Comcare — Navy & WHS Orange",
+  "jurisdiction": "Commonwealth / ACT (Comcare)",
+  "notes": "Derived from public comcare.gov.au CSS custom properties (--color-blue-very-dark #003C71, --color-orange #FF7C00) with a 14% soft orange halo (#FFEBD6). Strong visual distinction for hazard/injury highlights.",
+  "tokens": {
+    "#1E293B": "#003C71",
+    "#64748B": "#64748B",
+    "#94A3B8": "#94A3B8",
+    "#E2E8F0": "#E2E8F0",
+    "#DC4C2E": "#FF7C00",
+    "#FDE8E1": "#FFEBD6",
+    "#F8FAFC": "#F8FAFC",
+    "#CBD5E1": "#C6DAE7"
+  }
+}

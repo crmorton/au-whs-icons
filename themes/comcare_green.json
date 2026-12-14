@@ -1,0 +1,17 @@
+{
+  "$schema": "./theme.schema.json",
+  "id": "comcare_green",
+  "name": "Comcare — Navy & Recovery Green",
+  "jurisdiction": "Commonwealth / ACT (Comcare)",
+  "notes": "Derived from public comcare.gov.au CSS custom properties (--color-blue-heading #1A304D, --color-green #497E25, --color-green-pale #D8E7BB). Ideal for recovery/RTW dashboards or where red/orange is reserved for alerts.",
+  "tokens": {
+    "#1E293B": "#1A304D",
+    "#64748B": "#64748B",
+    "#94A3B8": "#94A3B8",
+    "#E2E8F0": "#E2E8F0",
+    "#DC4C2E": "#497E25",
+    "#FDE8E1": "#D8E7BB",
+    "#F8FAFC": "#F8FAFC",
+    "#CBD5E1": "#C6DAE7"
+  }
+}

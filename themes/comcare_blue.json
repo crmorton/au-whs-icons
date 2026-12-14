@@ -1,0 +1,17 @@
+{
+  "$schema": "./theme.schema.json",
+  "id": "comcare_blue",
+  "name": "Comcare — Signature Navy & Blue",
+  "jurisdiction": "Commonwealth / ACT (Comcare)",
+  "notes": "Derived from public comcare.gov.au CSS custom properties (--color-blue-very-dark #003C71, --color-blue-mid #045AB7, --color-blue-highlight #BDD7EE, --color-grey-350 #C6DAE7). Meets WCAG 2.0 AA contrast at 24–32px.",
+  "tokens": {
+    "#1E293B": "#003C71",
+    "#64748B": "#64748B",
+    "#94A3B8": "#94A3B8",
+    "#E2E8F0": "#E2E8F0",
+    "#DC4C2E": "#045AB7",
+    "#FDE8E1": "#BDD7EE",
+    "#F8FAFC": "#F8FAFC",
+    "#CBD5E1": "#C6DAE7"
+  }
+}

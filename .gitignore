@@ -1,0 +1,32 @@
+# Generated build outputs (reproducible via build_toocs_icons.py & attached to GitHub Releases)
+output/
+dist/
+release_assets/
+
+# Auto-generated GitHub Pages gallery (built & deployed by .github/workflows/pages.yml)
+docs/
+
+# Keep themes/previews/ committed so README.md & THEMES.md images render on GitHub
+# (Explicit negation here as documentation of intent)
+!themes/previews/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Local Power BI test files (avoid accidentally committing PBIX binaries or test data)
+*.pbix
+*.pbit
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp

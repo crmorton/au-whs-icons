@@ -1,0 +1,14 @@
+{
+  "$schema": "./theme.schema.json",
+  "name": "WorkSafe Victoria — Digital AA Red",
+  "tokens": {
+    "#1E293B": "#3D3C36",
+    "#64748B": "#6E6D66",
+    "#94A3B8": "#939490",
+    "#E2E8F0": "#E6E5E0",
+    "#DC4C2E": "#DA3E26",
+    "#FDE8E1": "#FCE3DF",
+    "#F8FAFC": "#F6F5F2",
+    "#CBD5E1": "#C7C7C3"
+  }
+}
