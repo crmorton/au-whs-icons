@@ -1,0 +1,17 @@
+{
+  "$schema": "./theme.schema.json",
+  "id": "office_2023_blue",
+  "name": "Office 2023 — Deep Navy & Petrol Blue",
+  "jurisdiction": "Microsoft 365 Default Palette",
+  "notes": "Mapped from Office 2023 clrScheme (dk2 #0E2841, accent1 #156082, hlink #467886).",
+  "tokens": {
+    "#1E293B": "#0E2841",
+    "#64748B": "#467886",
+    "#94A3B8": "#8FA6B5",
+    "#E2E8F0": "#E1E8EE",
+    "#DC4C2E": "#156082",
+    "#FDE8E1": "#DEEBF1",
+    "#F8FAFC": "#F7F9FB",
+    "#CBD5E1": "#CBD6DF"
+  }
+}
