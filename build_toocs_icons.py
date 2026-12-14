@@ -713,15 +713,28 @@ def build_interactive_gallery(
     manifest: dict,
     out_dir: Path,
 ) -> Path:
-    """Build a zero-backend interactive GitHub Pages gallery (docs/index.html) for all 237 icons."""
+    """Build a zero-backend interactive GitHub Pages gallery (docs/index.html) grouped into TOOCS, ANZSCO & Auxiliary."""
     all_suites = list(manifest["toocs_suites"]) + list(manifest["auxiliary_suites"])
     icons_payload: list[dict] = []
+
+    domain_meta = {
+        "Mechanism": {"group": "TOOCS", "label": "Mechanism", "order": 1},
+        "Nature": {"group": "TOOCS", "label": "Nature", "order": 2},
+        "BodilyLocation": {"group": "TOOCS", "label": "Bodily Location", "order": 3},
+        "Agency": {"group": "TOOCS", "label": "Agency", "order": 4},
+        "Occupation": {"group": "ANZSCO", "label": "Occupation", "order": 5},
+        "Gender": {"group": "Auxiliary", "label": "Gender", "order": 6},
+        "PaymentType": {"group": "Auxiliary", "label": "Payment Type", "order": 7},
+        "KPIMeasure": {"group": "Auxiliary", "label": "KPI Measure", "order": 8},
+        "OtherUI": {"group": "Auxiliary", "label": "Other UI", "order": 9},
+    }
 
     for suite in all_suites:
         folder_path = resolve_suite_folder(svgs_root, suite["folders"])
         domain = suite["domain"]
         level = suite["level"]
         overrides: dict[str, str] = suite.get("code_overrides", {})
+        meta = domain_meta.get(domain, {"group": "Auxiliary", "label": domain, "order": 99})
 
         for svg_path in sorted(folder_path.glob("*.svg")):
             raw_svg = svg_path.read_text(encoding="utf-8")
@@ -730,7 +743,10 @@ def build_interactive_gallery(
             canonical_code = overrides.get(code, code)
             icons_payload.append(
                 {
+                    "group": meta["group"],
                     "domain": domain,
+                    "domainLabel": meta["label"],
+                    "domainOrder": meta["order"],
                     "level": level,
                     "suite": folder_path.name,
                     "code": canonical_code,
@@ -740,6 +756,9 @@ def build_interactive_gallery(
                 }
             )
 
+    # Keep groups & domains in canonical order: TOOCS -> ANZSCO -> Auxiliary (Gender, Payment Type, KPI Measure, Other UI)
+    icons_payload.sort(key=lambda ic: (ic["domainOrder"], LEVEL_SORT_ORDER.get(ic["level"], 99), ic["code"]))
+
     themes = discover_themes(themes_dir)
     semantic_tokens = [{"hex": h, "role": r} for h, r in manifest["semantic_tokens"]]
 
@@ -748,6 +767,12 @@ def build_interactive_gallery(
         "version": manifest["version"],
         "semanticTokens": semantic_tokens,
         "themes": themes,
+        "groups": [
+            {"id": "TOOCS", "label": "TOOCS", "domains": ["Mechanism", "Nature", "BodilyLocation", "Agency"]},
+            {"id": "ANZSCO", "label": "ANZSCO", "domains": ["Occupation"]},
+            {"id": "Auxiliary", "label": "Auxiliary", "domains": ["Gender", "PaymentType", "KPIMeasure", "OtherUI"]},
+        ],
+        "domainLabels": {k: v["label"] for k, v in domain_meta.items()},
         "icons": icons_payload,
     }
     safe_json = json.dumps(gallery_data, separators=(",", ":")).replace("</", "<\\/")
@@ -762,9 +787,9 @@ def build_interactive_gallery(
     :root {{ --bg: #F8FAFC; --surface: #FFFFFF; --ink: #0F172A; --muted: #64748B; --border: #E2E8F0; --accent: #DC4C2E; }}
     * {{ box-sizing: border-box; }}
     body {{ margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }}
-    header {{ background: var(--surface); border-bottom: 1px solid var(--border); padding: 20px 24px; position: sticky; top: 0; z-index: 20; }}
+    header {{ background: var(--surface); border-bottom: 1px solid var(--border); padding: 18px 24px; position: sticky; top: 0; z-index: 20; }}
     .wrap {{ max-width: 1280px; margin: 0 auto; }}
-    .top-bar {{ display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 14px; }}
+    .top-bar {{ display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 12px; }}
     h1 {{ font-size: 20px; margin: 0; display: flex; align-items: center; gap: 10px; }}
     .ver {{ font-size: 12px; font-weight: 600; background: #F1F5F9; color: #334155; padding: 2px 8px; border-radius: 999px; }}
     .subtitle {{ color: var(--muted); font-size: 13px; margin: 2px 0 0; }}
@@ -776,16 +801,25 @@ def build_interactive_gallery(
     .btn:hover {{ background: #F1F5F9; }}
     .btn-primary {{ background: #1E293B; color: #FFFFFF; border-color: #1E293B; }}
     .btn-primary:hover {{ background: #334155; }}
-    .pills {{ display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }}
-    .pill {{ padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border); background: #FFFFFF; color: #475569; font-size: 12px; font-weight: 600; cursor: pointer; }}
-    .pill.active {{ background: #1E293B; color: #FFFFFF; border-color: #1E293B; }}
+    .filter-groups {{ display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }}
+    .group-cluster {{ display: inline-flex; flex-wrap: wrap; align-items: center; gap: 5px; padding: 4px 6px; border: 1px solid var(--border); border-radius: 12px; background: #F8FAFC; }}
+    .pill {{ padding: 5px 10px; border-radius: 999px; border: 1px solid transparent; background: #FFFFFF; color: #475569; font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap; box-shadow: 0 0 0 1px #E2E8F0; }}
+    .pill:hover {{ background: #F1F5F9; color: #0F172A; }}
+    .pill.group-pill {{ background: #E2E8F0; color: #1E293B; text-transform: uppercase; letter-spacing: 0.03em; font-size: 11px; box-shadow: none; }}
+    .pill.group-pill:hover {{ background: #CBD5E1; }}
+    .pill.active {{ background: #1E293B; color: #FFFFFF; box-shadow: none; }}
     .palette-bar {{ display: none; margin-top: 12px; padding: 12px; background: #F8FAFC; border: 1px solid var(--border); border-radius: 10px; flex-wrap: wrap; gap: 12px; align-items: center; }}
     .palette-bar.open {{ display: flex; }}
     .swatch {{ display: flex; align-items: center; gap: 6px; font-size: 11px; color: #334155; }}
     .swatch input[type="color"] {{ width: 26px; height: 26px; border: 1px solid #CBD5E1; border-radius: 6px; padding: 0; background: none; cursor: pointer; }}
-    main {{ padding: 20px 24px 48px; }}
-    .status {{ font-size: 13px; color: var(--muted); margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; }}
-    .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }}
+    main {{ padding: 18px 24px 48px; }}
+    .status {{ font-size: 13px; color: var(--muted); margin-bottom: 12px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; }}
+    .section-block {{ margin-bottom: 26px; }}
+    .section-head {{ display: flex; align-items: baseline; gap: 8px; margin: 0 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }}
+    .section-badge {{ font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 2px 7px; border-radius: 6px; background: #E2E8F0; color: #334155; }}
+    .section-title {{ font-size: 15px; font-weight: 700; color: #0F172A; margin: 0; }}
+    .section-count {{ font-size: 12px; color: var(--muted); }}
+    .grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(236px, 1fr)); gap: 14px; }}
     .card {{ background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px; transition: border-color 0.15s; }}
     .card:hover {{ border-color: #94A3B8; }}
     .card-top {{ display: flex; gap: 12px; align-items: center; }}
@@ -796,7 +830,7 @@ def build_interactive_gallery(
     .domain-tag {{ font-size: 11px; color: var(--muted); }}
     .title {{ font-size: 13px; font-weight: 500; line-height: 1.3; margin-top: 3px; word-break: break-word; }}
     .actions {{ display: flex; gap: 6px; margin-top: auto; padding-top: 8px; border-top: 1px solid #F1F5F9; }}
-    .actions button {{ flex: 1; padding: 5px 6px; font-size: 11px; border: 1px solid var(--border); border-radius: 6px; background: #F8FAFC; color: #334155; cursor: pointer; font-weight: 600; }}
+    .actions button {{ flex: 1; padding: 5px 6px; font-size: 11px; border: 1px solid var(--border); border-radius: 6px; background: #F8FAFC; color: #334155; cursor: pointer; font-weight: 600; white-space: nowrap; }}
     .actions button:hover {{ background: #E2E8F0; color: #0F172A; }}
     .toast {{ position: fixed; bottom: 20px; right: 20px; background: #0F172A; color: #FFFFFF; padding: 10px 16px; border-radius: 8px; font-size: 13px; opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 50; }}
     .toast.show {{ opacity: 1; }}
@@ -819,7 +853,7 @@ def build_interactive_gallery(
         </div>
       </div>
       <div id="paletteBar" class="palette-bar"></div>
-      <div id="domainPills" class="pills"></div>
+      <div id="filterGroups" class="filter-groups"></div>
     </div>
   </header>
 
@@ -828,7 +862,7 @@ def build_interactive_gallery(
       <span id="countLabel"></span>
       <span>Click any card action to download themed SVG/PNG (512px) or copy Power BI <code>svg-utf8</code> URI</span>
     </div>
-    <div id="grid" class="grid"></div>
+    <div id="sections"></div>
   </main>
 
   <footer>
@@ -839,7 +873,7 @@ def build_interactive_gallery(
   <script id="gallery-data" type="application/json">{safe_json}</script>
   <script>
     const DATA = JSON.parse(document.getElementById("gallery-data").textContent);
-    let activeDomain = "All";
+    let filterMode = {{ type: "all", value: "All" }};
     let isTransparent = false;
     let currentTokens = {{}};
 
@@ -850,7 +884,7 @@ def build_interactive_gallery(
         currentTokens[t.hex] = (theme.mapping && theme.mapping[t.hex]) || t.hex;
       }});
       renderPaletteInputs();
-      renderGrid();
+      renderSections();
     }}
 
     function applyTheme(rawSvg, tokens, transparent) {{
@@ -929,7 +963,7 @@ def build_interactive_gallery(
         inp.value = currentTokens[t.hex];
         inp.addEventListener("input", e => {{
           currentTokens[t.hex] = e.target.value.toUpperCase();
-          renderGrid();
+          renderSections();
         }});
         const txt = document.createElement("span");
         txt.innerHTML = `<strong>${{t.role}}</strong><br><code>${{currentTokens[t.hex]}}</code>`;
@@ -956,73 +990,156 @@ def build_interactive_gallery(
       bar.appendChild(exportBtn);
     }}
 
-    function renderGrid() {{
+    function setFilter(type, value) {{
+      filterMode = {{ type, value }};
+      document.querySelectorAll("#filterGroups .pill").forEach(btn => {{
+        const match = btn.dataset.ftype === type && btn.dataset.fval === value;
+        btn.classList.toggle("active", match);
+      }});
+      renderSections();
+    }}
+
+    function buildCard(ic) {{
+      const themedSvg = applyTheme(ic.svg, currentTokens, isTransparent);
+      const pbiUri = toPbiUtf8Uri(themedSvg);
+
+      const card = document.createElement("div");
+      card.className = "card";
+      card.innerHTML = `
+        <div class="card-top">
+          <div class="preview"><img alt=""></div>
+          <div class="meta">
+            <div class="code"></div>
+            <div class="domain-tag"></div>
+            <div class="title"></div>
+          </div>
+        </div>
+        <div class="actions">
+          <button type="button" data-act="svg">SVG</button>
+          <button type="button" data-act="png">PNG</button>
+          <button type="button" data-act="pbi">Copy PBI</button>
+        </div>
+      `;
+      card.querySelector("img").src = pbiUri;
+      card.querySelector("img").alt = ic.title;
+      card.querySelector(".code").textContent = ic.code;
+      card.querySelector(".code").style.color = currentTokens["#DC4C2E"] || "#DC4C2E";
+      card.querySelector(".domain-tag").textContent = `${{ic.group}} · ${{ic.level}}`;
+      card.querySelector(".title").textContent = ic.title;
+
+      card.querySelector('[data-act="svg"]').addEventListener("click", () => {{
+        downloadBlob(new Blob([themedSvg], {{ type: "image/svg+xml" }}), ic.filename);
+        showToast(`Downloaded ${{ic.filename}}`);
+      }});
+      card.querySelector('[data-act="png"]').addEventListener("click", () => {{
+        downloadPng(themedSvg, ic.filename.replace(/\\.svg$/i, ".png"), 512);
+        showToast(`Downloaded 512px PNG for ${{ic.code}}`);
+      }});
+      card.querySelector('[data-act="pbi"]').addEventListener("click", async () => {{
+        try {{
+          await navigator.clipboard.writeText(pbiUri);
+          showToast(`Copied Power BI URI for ${{ic.code}} (${{pbiUri.length}} chars)`);
+        }} catch {{
+          showToast("Clipboard blocked — allow clipboard permissions");
+        }}
+      }});
+      return card;
+    }}
+
+    function renderSections() {{
       const q = document.getElementById("search").value.trim().toLowerCase();
       const filtered = DATA.icons.filter(ic => {{
-        if (activeDomain !== "All" && ic.domain !== activeDomain) return false;
+        if (filterMode.type === "group" && ic.group !== filterMode.value) return false;
+        if (filterMode.type === "domain" && ic.domain !== filterMode.value) return false;
         if (!q) return true;
         return ic.code.toLowerCase().includes(q) ||
                ic.title.toLowerCase().includes(q) ||
-               ic.domain.toLowerCase().includes(q) ||
+               ic.group.toLowerCase().includes(q) ||
+               ic.domainLabel.toLowerCase().includes(q) ||
                ic.level.toLowerCase().includes(q);
       }});
 
       document.getElementById("countLabel").textContent = `Showing ${{filtered.length}} of ${{DATA.icons.length}} icons`;
-      const grid = document.getElementById("grid");
-      grid.innerHTML = "";
+      const container = document.getElementById("sections");
+      container.innerHTML = "";
       const frag = document.createDocumentFragment();
 
+      // Group filtered icons by (group, domain) preserving canonical order
+      const buckets = new Map();
       filtered.forEach(ic => {{
-        const themedSvg = applyTheme(ic.svg, currentTokens, isTransparent);
-        const pbiUri = toPbiUtf8Uri(themedSvg);
-
-        const card = document.createElement("div");
-        card.className = "card";
-        card.innerHTML = `
-          <div class="card-top">
-            <div class="preview"><img alt=""></div>
-            <div class="meta">
-              <div class="code"></div>
-              <div class="domain-tag"></div>
-              <div class="title"></div>
-            </div>
-          </div>
-          <div class="actions">
-            <button type="button" data-act="svg">SVG</button>
-            <button type="button" data-act="png">PNG</button>
-            <button type="button" data-act="pbi">Copy PBI</button>
-          </div>
-        `;
-        card.querySelector("img").src = pbiUri;
-        card.querySelector("img").alt = ic.title;
-        card.querySelector(".code").textContent = ic.code;
-        card.querySelector(".code").style.color = currentTokens["#DC4C2E"] || "#DC4C2E";
-        card.querySelector(".domain-tag").textContent = `${{ic.domain}} · ${{ic.level}}`;
-        card.querySelector(".title").textContent = ic.title;
-
-        card.querySelector('[data-act="svg"]').addEventListener("click", () => {{
-          downloadBlob(new Blob([themedSvg], {{ type: "image/svg+xml" }}), ic.filename);
-          showToast(`Downloaded ${{ic.filename}}`);
-        }});
-        card.querySelector('[data-act="png"]').addEventListener("click", () => {{
-          downloadPng(themedSvg, ic.filename.replace(/\\.svg$/i, ".png"), 512);
-          showToast(`Downloaded 512px PNG for ${{ic.code}}`);
-        }});
-        card.querySelector('[data-act="pbi"]').addEventListener("click", async () => {{
-          try {{
-            await navigator.clipboard.writeText(pbiUri);
-            showToast(`Copied Power BI URI for ${{ic.code}} (${{pbiUri.length}} chars)`);
-          }} catch {{
-            showToast("Clipboard blocked — allow clipboard permissions");
-          }}
-        }});
-
-        frag.appendChild(card);
+        const key = `${{ic.group}}::${{ic.domain}}`;
+        if (!buckets.has(key)) {{
+          buckets.set(key, {{ group: ic.group, domainLabel: ic.domainLabel, items: [] }});
+        }}
+        buckets.get(key).items.push(ic);
       }});
-      grid.appendChild(frag);
+
+      buckets.forEach(bucket => {{
+        const sec = document.createElement("section");
+        sec.className = "section-block";
+        sec.innerHTML = `
+          <div class="section-head">
+            <span class="section-badge"></span>
+            <h2 class="section-title"></h2>
+            <span class="section-count"></span>
+          </div>
+          <div class="grid"></div>
+        `;
+        sec.querySelector(".section-badge").textContent = bucket.group;
+        sec.querySelector(".section-title").textContent = bucket.domainLabel;
+        sec.querySelector(".section-count").textContent = `${{bucket.items.length}} icons`;
+        const grid = sec.querySelector(".grid");
+        bucket.items.forEach(ic => grid.appendChild(buildCard(ic)));
+        frag.appendChild(sec);
+      }});
+
+      container.appendChild(frag);
     }}
 
-    // Init theme dropdown & domain filter pills
+    // Build grouped filter navigation bar
+    const filterBar = document.getElementById("filterGroups");
+    const allBtn = document.createElement("button");
+    allBtn.type = "button";
+    allBtn.className = "pill active";
+    allBtn.dataset.ftype = "all";
+    allBtn.dataset.fval = "All";
+    allBtn.textContent = `All (${{DATA.icons.length}})`;
+    allBtn.addEventListener("click", () => setFilter("all", "All"));
+    filterBar.appendChild(allBtn);
+
+    DATA.groups.forEach(grp => {{
+      const grpItems = DATA.icons.filter(i => i.group === grp.id);
+      if (!grpItems.length) return;
+
+      const cluster = document.createElement("div");
+      cluster.className = "group-cluster";
+
+      const grpBtn = document.createElement("button");
+      grpBtn.type = "button";
+      grpBtn.className = "pill group-pill";
+      grpBtn.dataset.ftype = "group";
+      grpBtn.dataset.fval = grp.id;
+      grpBtn.textContent = `${{grp.label}} (${{grpItems.length}})`;
+      grpBtn.addEventListener("click", () => setFilter("group", grp.id));
+      cluster.appendChild(grpBtn);
+
+      grp.domains.forEach(dom => {{
+        const cnt = DATA.icons.filter(i => i.domain === dom).length;
+        if (!cnt) return;
+        const domBtn = document.createElement("button");
+        domBtn.type = "button";
+        domBtn.className = "pill";
+        domBtn.dataset.ftype = "domain";
+        domBtn.dataset.fval = dom;
+        domBtn.textContent = `${{DATA.domainLabels[dom] || dom}} (${{cnt}})`;
+        domBtn.addEventListener("click", () => setFilter("domain", dom));
+        cluster.appendChild(domBtn);
+      }});
+
+      filterBar.appendChild(cluster);
+    }});
+
+    // Init theme dropdown & toolbar controls
     const sel = document.getElementById("themeSelect");
     DATA.themes.forEach(t => {{
       const opt = document.createElement("option");
@@ -1031,28 +1148,10 @@ def build_interactive_gallery(
       sel.appendChild(opt);
     }});
     sel.addEventListener("change", e => resetTokensFromTheme(e.target.value));
-
-    const domains = ["All", ...Array.from(new Set(DATA.icons.map(i => i.domain)))];
-    const pillBox = document.getElementById("domainPills");
-    domains.forEach(d => {{
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "pill" + (d === "All" ? " active" : "");
-      const cnt = d === "All" ? DATA.icons.length : DATA.icons.filter(i => i.domain === d).length;
-      b.textContent = `${{d}} (${{cnt}})`;
-      b.addEventListener("click", () => {{
-        activeDomain = d;
-        pillBox.querySelectorAll(".pill").forEach(x => x.classList.remove("active"));
-        b.classList.add("active");
-        renderGrid();
-      }});
-      pillBox.appendChild(b);
-    }});
-
-    document.getElementById("search").addEventListener("input", renderGrid);
+    document.getElementById("search").addEventListener("input", renderSections);
     document.getElementById("transparentToggle").addEventListener("change", e => {{
       isTransparent = e.target.checked;
-      renderGrid();
+      renderSections();
     }});
     document.getElementById("togglePalette").addEventListener("click", () => {{
       document.getElementById("paletteBar").classList.toggle("open");
