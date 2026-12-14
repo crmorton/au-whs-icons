@@ -1,0 +1,88 @@
+name: Build & Publish au-whs-icons Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Cairo & rendering dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libcairo2 fonts-dejavu-core zip
+          pip install cairosvg pillow jsonschema
+
+      - name: Validate themes against themes/theme.schema.json
+        run: |
+          python - <<'EOF'
+          import json
+          from pathlib import Path
+          import jsonschema
+
+          schema = json.loads(Path("themes/theme.schema.json").read_text(encoding="utf-8"))
+          for tf in sorted(Path("themes").glob("*.json")):
+              if tf.name.endswith(".schema.json"):
+                  continue
+              data = json.loads(tf.read_text(encoding="utf-8"))
+              jsonschema.validate(instance=data, schema=schema)
+              print(f"Validated theme: {tf}")
+          EOF
+
+      - name: Build BI tables (svg-utf8 & png-base64) + Media packs + Theme showcase
+        run: |
+          mkdir -p dist/bi-tables dist/media-packs
+          python build_toocs_icons.py --render-themes --out-dir dist/media-packs/theme_previews
+
+          for tf in themes/*.json; do
+            [[ "$tf" == *.schema.json ]] && continue
+            slug="$(basename "$tf" .json)"
+            echo "=== Building theme: $slug ==="
+
+            # Power BI svg-utf8 (default)
+            python build_toocs_icons.py --build-master --theme "$tf" --format svg-utf8 --out-dir "dist/bi-tables/${slug}/toocs_svg_utf8"
+            python build_toocs_icons.py --build-auxiliary --theme "$tf" --format svg-utf8 --out-dir "dist/bi-tables/${slug}/auxiliary_svg_utf8"
+
+            # Raster png-base64 fallback (128px)
+            python build_toocs_icons.py --build-master --theme "$tf" --format png-base64 --out-dir "dist/bi-tables/${slug}/toocs_png_base64"
+            python build_toocs_icons.py --build-auxiliary --theme "$tf" --format png-base64 --out-dir "dist/bi-tables/${slug}/auxiliary_png_base64"
+
+            # Marketing / Comms / SharePoint media pack (framed + transparent SVGs & 256px PNGs)
+            python build_toocs_icons.py --export-media --theme "$tf" --media-png-sizes 256 --out-dir "dist/media-packs/${slug}"
+          done
+
+      - name: Package 3 release ZIP bundles
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          mkdir -p release_assets
+          # 1. Canonical source (for Databricks Bronze UC Volume / SharePoint mirroring)
+          zip -r "release_assets/au-whs-icons-${TAG}-canonical-source.zip" \
+            svgs manifest.json themes/theme.schema.json themes/default.json LICENSE NOTICE README.md THEMES.md
+
+          # 2. Pre-built BI tables (Power BI CSV & Power Query M)
+          (cd dist/bi-tables && zip -r "../../release_assets/au-whs-icons-${TAG}-bi-tables.zip" .)
+
+          # 3. Marketing & Education media packs (themed SVGs + 256px PNGs)
+          (cd dist/media-packs && zip -r "../../release_assets/au-whs-icons-${TAG}-media-packs.zip" .)
+
+      - name: Create GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: release_assets/*.zip
