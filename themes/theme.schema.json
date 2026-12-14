@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/au-whs-icons/main/themes/theme.schema.json",
+  "title": "au-whs-icons Brand Theme Preset",
+  "type": "object",
+  "required": ["name", "tokens"],
+  "additionalProperties": true,
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Human-readable display name for this theme preset."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_-]+$",
+      "description": "Optional machine-friendly theme identifier (e.g. comcare_primary)."
+    },
+    "jurisdiction": {
+      "type": "string",
+      "description": "Optional jurisdiction or organisation tag."
+    },
+    "notes": {
+      "type": "string",
+      "description": "Optional WCAG contrast or usage guidance."
+    },
+    "tokens": {
+      "type": "object",
+      "required": [
+        "#1E293B",
+        "#64748B",
+        "#94A3B8",
+        "#E2E8F0",
+        "#DC4C2E",
+        "#FDE8E1",
+        "#F8FAFC",
+        "#CBD5E1"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "#1E293B": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "description": "Primary ink / outlines" },
+        "#64748B": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "description": "Secondary ink & modifier badges" },
+        "#94A3B8": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "description": "Mid-neutral fills" },
+        "#E2E8F0": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "description": "Light-neutral fills" },
+        "#DC4C2E": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "description": "Focal highlight accent" },
+        "#FDE8E1": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "description": "Soft accent halo / powered disc" },
+        "#F8FAFC": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "description": "Card background & bright cutouts" },
+        "#CBD5E1": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "description": "Outer card border" }
+      }
+    }
+  }
+}

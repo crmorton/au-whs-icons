@@ -1,0 +1,22 @@
+au-whs-icons — Attribution & Non-Endorsement Notice
+===================================================
+
+1. Independent Community Project
+   This repository is maintained independently under the MIT License. It is
+   not an official publication of Safe Work Australia, Comcare, WorkSafe
+   Victoria, the Australian Bureau of Statistics (ABS), or any Commonwealth,
+   State, or Territory work health and safety regulator or insurer.
+
+2. Classification References
+   - Injury, disease, bodily location, mechanism, and agency codes and titles
+     are aligned with Safe Work Australia's Type of Occurrence Classification
+     System (TOOCS).
+   - Occupation codes and titles are aligned with the Australian Bureau of
+     Statistics (ABS) Australian and New Zealand Standard Classification of
+     Occupations (ANZSCO).
+
+3. Optional Colour Theme Presets
+   JSON theme files under themes/ reproduce public colour palette hex tokens
+   solely for visual compatibility in reporting and analytics. This project
+   does not include, reproduce, or grant rights to any government crest,
+   agency logo, or registered trademark.

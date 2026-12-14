@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "project": "au-whs-icons",
+  "version": "1.0.0",
+  "license": "MIT",
+  "classifications": {
+    "toocs": "Safe Work Australia TOOCS (3.1 / 3.2)",
+    "occupation": "ABS ANZSCO"
+  },
+  "canvas": {
+    "viewBox": "0 0 64 64",
+    "safeZone": "10..54",
+    "cardElementId": "card-bg",
+    "powerBiMaxChars": 32766
+  },
+  "semantic_tokens": [
+    { "hex": "#1E293B", "role": "Primary", "description": "Primary ink, structural outlines, anatomy contours" },
+    { "hex": "#64748B", "role": "Secondary", "description": "Secondary ink, modifier badges (..., ?, clock)" },
+    { "hex": "#94A3B8", "role": "Mid Fill", "description": "Mid-neutral shading and depth fills" },
+    { "hex": "#E2E8F0", "role": "Light Fill", "description": "Primary light-neutral body and equipment fills" },
+    { "hex": "#DC4C2E", "role": "Accent", "description": "Focal hazard, target anatomy, or functional highlight" },
+    { "hex": "#FDE8E1", "role": "Halo Tint", "description": "Soft accent aura and upper-left powered-tool disc" },
+    { "hex": "#F8FAFC", "role": "Card BG", "description": "Rounded card background and crisp cutouts" },
+    { "hex": "#CBD5E1", "role": "Border", "description": "Outer rounded card border stroke" }
+  ],
+  "protected_tokens": [
+    { "hex": "#0D9488", "purpose": "PTSD Classic Awareness Teal (primary)" },
+    { "hex": "#0F766E", "purpose": "PTSD Classic Awareness Teal (fold shade)" },
+    { "hex": "#CCFBF1", "purpose": "PTSD Classic Awareness Teal (halo)" }
+  ],
+  "theme_sample_icons": [
+    { "folders": ["mechanism_major", "mechanism"], "pattern": "0_*.svg", "label": "Mech 0" },
+    { "folders": ["nature_sub"], "pattern": "H2_*.svg", "label": "NOI H2" },
+    { "folders": ["bodily_major"], "pattern": "3_*.svg", "label": "Loc 3" },
+    { "folders": ["agency_sub"], "pattern": "15_*.svg", "label": "Agy 15" },
+    { "folders": ["agency_sub"], "pattern": "34_*.svg", "label": "Agy 34" },
+    { "folders": ["agency_sub"], "pattern": "23_*.svg", "label": "Agy 23" }
+  ],
+  "toocs_suites": [
+    { "folders": ["mechanism_major", "mechanism"], "domain": "Mechanism", "level": "Major" },
+    { "folders": ["mechanism_sub"], "domain": "Mechanism", "level": "SubMajor" },
+    {
+      "folders": ["nature_class"],
+      "domain": "Nature",
+      "level": "Class",
+      "code_overrides": { "0": "I", "1": "D", "2": "P" }
+    },
+    { "folders": ["nature_major"], "domain": "Nature", "level": "Major" },
+    { "folders": ["nature_sub"], "domain": "Nature", "level": "SubMajor" },
+    { "folders": ["nature_mh_minor"], "domain": "Nature", "level": "Minor" },
+    { "folders": ["bodily_major"], "domain": "BodilyLocation", "level": "Major" },
+    { "folders": ["bodily_sub"], "domain": "BodilyLocation", "level": "SubMajor" },
+    { "folders": ["agency_major"], "domain": "Agency", "level": "Major" },
+    { "folders": ["agency_sub"], "domain": "Agency", "level": "SubMajor" }
+  ],
+  "parent_mirrors": [
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "A1", "source_level": "Major", "source_code": "A" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "B1", "source_level": "Major", "source_code": "B" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "C1", "source_level": "Major", "source_code": "C" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "D1", "source_level": "Major", "source_code": "D" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "E1", "source_level": "Major", "source_code": "E" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "G1", "source_level": "Major", "source_code": "G" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "I1", "source_level": "Major", "source_code": "I" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "J1", "source_level": "Major", "source_code": "J" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "K1", "source_level": "Major", "source_code": "K" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "L1", "source_level": "Major", "source_code": "L" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "M1", "source_level": "Major", "source_code": "M" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "N1", "source_level": "Major", "source_code": "N" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "O1", "source_level": "Major", "source_code": "O" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "P1", "source_level": "Major", "source_code": "P" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "Q1", "source_level": "Major", "source_code": "Q" },
+    { "domain": "Nature", "target_level": "SubMajor", "target_code": "R1", "source_level": "Major", "source_code": "R" },
+    { "domain": "BodilyLocation", "target_level": "SubMajor", "target_code": "21", "source_level": "Major", "source_code": "2" },
+    { "domain": "BodilyLocation", "target_level": "SubMajor", "target_code": "80", "source_level": "Major", "source_code": "8" },
+    { "domain": "BodilyLocation", "target_level": "SubMajor", "target_code": "90", "source_level": "Major", "source_code": "9" },
+    { "domain": "Agency", "target_level": "SubMajor", "target_code": "99", "source_level": "Major", "source_code": "9" }
+  ],
+  "split_slash_codes": true,
+  "auxiliary_suites": [
+    { "folders": ["payment_types", "payments"], "domain": "PaymentType", "level": "Category" },
+    { "folders": ["occupation", "occupations", "occupation_anzsco"], "domain": "Occupation", "level": "ANZSCO" },
+    { "folders": ["kpi_measures", "kpi", "kpis"], "domain": "KPIMeasure", "level": "Measure" },
+    { "folders": ["gender", "genders"], "domain": "Gender", "level": "Category" },
+    { "folders": ["other_ui", "other"], "domain": "OtherUI", "level": "Element" }
+  ]
+}

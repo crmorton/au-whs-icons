@@ -1,0 +1,17 @@
+{
+  "$schema": "./theme.schema.json",
+  "id": "default",
+  "name": "Default — Neutral Slate & Vermilion",
+  "jurisdiction": "National / Agnostic",
+  "notes": "Canonical neutral cool-slate palette with high-contrast vermilion focal accent.",
+  "tokens": {
+    "#1E293B": "#1E293B",
+    "#64748B": "#64748B",
+    "#94A3B8": "#94A3B8",
+    "#E2E8F0": "#E2E8F0",
+    "#DC4C2E": "#DC4C2E",
+    "#FDE8E1": "#FDE8E1",
+    "#F8FAFC": "#F8FAFC",
+    "#CBD5E1": "#CBD5E1"
+  }
+}
