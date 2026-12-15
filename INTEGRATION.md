@@ -10,7 +10,7 @@ Power BI Desktop and Power BI Service reject `data:image/svg+xml;base64,...` in 
 1. Strips `<title>`, `role`, `aria-label`, and unused `id="card-bg"` attributes while **strictly preserving** `<clipPath>` and `<linearGradient>` `id`s (required by Bodily Location highlights and `705` gradient).
 2. Minifies to a single line and switches `"` → `'` for clean CSV and Power Query strings.
 3. URL-encodes `%` → `%25` *(first!)*, `#` → `%23`, and `&` → `%26`.
-4. Validates every string against Power BI's `32,766`-character column limit (all 237 icons sit between ~`570` and `3,900` characters—~25% smaller than Base64).
+4. Validates every string against Power BI's `32,766`-character column limit (all 238 icons sit between ~`570` and `3,900` characters—~25% smaller than Base64).
 
 > **PDF / PowerPoint Export Fallback:** If a specific downstream export requires raster images, run with `--format png-base64` (via Docker) to emit `128×128` `data:image/png;base64,...` URIs under the exact same `IconDataUri` column name.
 
@@ -68,8 +68,9 @@ $$;
 ## 3. Semantic Model Design (Hybrid Pattern)
 
 ### Materialised Columns on Denormalised Leaf Dimensions
-- Store `*IconUrl` columns directly on each denormalised TOOCS dimension table. Because VertiPaq dictionary-encodes repeated strings, even **3 themes across all 237 icons** occupies **< 2 MB** total while avoiding many-to-many snowflaking.
+- Store `*IconUrl` columns directly on each denormalised TOOCS dimension table. Because VertiPaq dictionary-encodes repeated strings, even **3 themes across all 238 icons** occupies **< 2 MB** total while avoiding many-to-many snowflaking.
 - Always keep TOOCS and ANZSCO join keys as **`text`** (preserving leading zeros `01`–`09`, Nature Class `'I'`/`'D'`/`'P'`, and split or composite codes `'34'`/`'35'`/`'34/35'`, `'73'`/`'74'`/`'73/74'`).
+- Presentation views can `COALESCE(..., unk.icon_data_uri)` against `icon_domain = 'OtherUI' AND icon_code = 'UNKNOWN'` to cleanly handle Kimball `-1` and unmapped codes.
 - For **Power BI New Card** KPI tiles, bind **`IconDataUriTransparent`** from `auxiliary_icons_master` to avoid card-inside-a-card double borders.
 
 ### Dynamic Matrix Drill-Down & Runtime Theme Switching (DAX)

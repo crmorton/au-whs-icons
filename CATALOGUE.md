@@ -1,6 +1,6 @@
 # au-whs-icons — Complete Icon Catalogue & Design System
 
-Complete enumerated inventory of all **237 canonical SVG icons** (`211` TOOCS + `6` ANZSCO + `20` Auxiliary) along with the visual design system, modifier badge grammar, and locked regional templates.
+Complete enumerated inventory of all **238 canonical SVG icons** (`211` TOOCS + `6` ANZSCO + `21` Auxiliary) along with the visual design system, modifier badge grammar, and locked regional templates.
 
 For live visual search, theme switching, and one-click SVG/PNG/Power BI URI downloads, use the **[Interactive Icon Gallery](https://<your-username>.github.io/au-whs-icons/)**.
 
@@ -334,6 +334,7 @@ Consistent modifier geometry is locked across all suites so users learn the visu
 |---|---|---|---|
 | `AGE` | Age Cohort | `AGE_age_cohort.svg` | Three graduated-stature neutral human busts (`#DC4C2E` primary foreground center) |
 | `PTSD` | PTSD Ribbon (Teal) | `PTSD_ptsd_ribbon_teal.svg` | Folded awareness ribbon in protected Classic Awareness Teal (`#0D9488` / `#0F766E` / `#CCFBF1`) |
+| `UNKNOWN` | Unknown or Unmapped | `UNKNOWN_unknown_or_unmapped.svg` | Dashed neutral `#E2E8F0`/`#64748B` placeholder ring with bold `#1E293B` `?` & `#DC4C2E` dot (fallback for Kimball `-1` & unmapped codes) |
 
 ---
 
